@@ -98,7 +98,7 @@ Alternar Linguística/ASR com Português e Constitucional; realizar primeira dis
 **Controle didático:** fonte genérica não basta. **Prática:** questões C/E no filtro do Gran e correção comentada.
 
 ### B11 · Português — concordância verbal e nominal
-**Status:** PENDENTE · **Itens:** PORT 5.5.
+**Status:** PARCIAL (teoria concluída em 10/12/2026; bateria com erro relatado, correção específica pendente) · **Itens:** PORT 5.5.
 **Conteúdo literal e referência à verticalização:** 5.5: Concordância verbal e nominal. [linha 13].
 **Fonte de ensino:** Gran Português: concordância, PDF/resumo + filtro de questões.
 **Controle didático:** preferir exercícios se domínio prévio. **Prática:** questões C/E no filtro do Gran e correção comentada.
