@@ -1,3 +1,9 @@
+## 10/12/2026 — Português: escopo adverbial, predicativos e complementos nominais
+
+Bateria de pontuação no chat: 4/5 (3 pontos líquidos; 2/3 oficiais, 2/2 inéditas); erro no item 76, Câmara 2012, Taquígrafo, caderno CAMARA12_006_22, gabarito definitivo E reconferido. Reforço: deslocamento de adjunto entre orações pode alterar escopo; não presumir alteração em todo deslocamento. Referências de treino: IRBr 2017, caderno 327_IRBR_001_01, questão 10 item 1 (E); SERES/PE edital 2021, questão 6 (B na justificativa oficial; múltipla escolha). Dúvidas adicionais: verbo significativo + predicativo (chegou cansado) ≠ verbo de ligação (anda cansado no sentido de estar); adjunto adnominal/complemento nominal em medo do inimigo: experienciador/sujeito de temer versus alvo/objeto de temer. Não generalizar agente/paciente nem delimitação. Mantida cobertura e ordem do plano; sem presumir resolução dos novos exercícios ou revisão espaçada. Não auditada duplicação integral das referências em apostilas anteriores.
+
+---
+
 ## 10/12/2026 — Português: resultado SE e revisão de pontuação
 
 Bateria inédita de SE efetivamente respondida: 14/15, 13 pontos líquidos; único erro item 10 (pronome reflexivo em função de objeto indireto: João se reservou o direito = reservou a si mesmo). Todas as distinções apassivadora/indeterminação acertadas. Reforço pontual, sem repetir bloco inteiro. Candidato reiterou preferência por questões oficiais. Revisão de P1-PORT 5.4 em curso; cobertura anterior A014 mantida; questões oficiais/revisões espaçadas/Anki novos não presumidos.
