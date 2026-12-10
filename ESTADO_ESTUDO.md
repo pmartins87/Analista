@@ -1,3 +1,9 @@
+## 10/12/2026 — Português: auditoria do item-pai 5
+
+Corrigida a marcação prematura de P1-PORT 5 (linha 8, Estudado? FALSE), pois os subitens 5.5–5.8 seguem pendentes; 5.1–5.4 previamente estudados e mantidos. Preservados data do primeiro estudo e registros históricos de questões/Anki referentes à cobertura parcial da A004. Iniciada revisão no chat de estrutura morfossintática e classes de palavras; sem presumir novos exercícios ou estudo dos quatro subitens pendentes. Plano mestre não alterado.
+
+---
+
 ## 10/12/2026 — Português P1: revisão item a item
 
 Candidato solicitou revisão direta do edital no chat e autorizou a marcação pelo assistente. Revisados itens 1, 2, 3, 4.1 e 4.2; itens 1, 2 e 4.1 já registrados anteriormente. Marcados P1-PORT 3 e 4.2 em 10/12/2026 na verticalização (linhas 4 e 7), fechando o item-pai 4 (data do primeiro estudo preservada). Dúvida esclarecida: Base IX, 3.º (ditongos abertos ei/oi em paroxítonas) versus Base X, 4.º–5.º (i/u tônicos após ditongo; feiúra → feiura; Piauí mantém acento), Decreto 6.583/2008. Questões, Anki e revisões espaçadas não presumidos; B30 teoria concluída, prática pendente. Ordem do plano mestre preservada; próximo item para esta revisão: P1-PORT 5/5.1. Fonte oficial: https://www.planalto.gov.br/ccivil_03/_ato2007-2010/2008/decreto/d6583.htm.
