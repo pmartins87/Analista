@@ -1,3 +1,9 @@
+## 10/12/2026 — Português: funções sintáticas e dificuldade com SE
+
+Na revisão direta no chat, candidato respondeu corretamente os 8 itens inéditos de funções sintáticas (8/8, 8 pontos líquidos; estado da atividade interativa observado). Declarou maior dificuldade na classificação do SE. Relatou compreensão do adjunto adnominal por caracterização/especificação/delimitação e do aposto explicativo; complementado o critério pela distinção entre modificação nominal e complemento argumental, inclusive ambiguidades. Ensino dirigido de SE e 15 itens inéditos apresentados; resolução ainda não confirmada. Referência oficial adicional: SEDUC/AL Professor Português 18/10/2026, item 63, gabarito definitivo E. Nenhuma marcação de questão oficial, Anki ou revisão espaçada efetuada; itens 5.1–5.4 já estudados, item-pai 5 permanece pendente até 5.5–5.8.
+
+---
+
 ## 10/12/2026 — Português: auditoria do item-pai 5
 
 Corrigida a marcação prematura de P1-PORT 5 (linha 8, Estudado? FALSE), pois os subitens 5.5–5.8 seguem pendentes; 5.1–5.4 previamente estudados e mantidos. Preservados data do primeiro estudo e registros históricos de questões/Anki referentes à cobertura parcial da A004. Iniciada revisão no chat de estrutura morfossintática e classes de palavras; sem presumir novos exercícios ou estudo dos quatro subitens pendentes. Plano mestre não alterado.
