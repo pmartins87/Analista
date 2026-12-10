@@ -146,7 +146,7 @@ Alternar Linguística/ASR com Português e Constitucional; realizar primeira dis
 **Controle didático:** não reestudar gramática portuguesa já fechada sem ganho. **Prática:** questões C/E no filtro do Gran e correção comentada.
 
 ### B19 · Português — regência e crase
-**Status:** PENDENTE · **Itens:** PORT 5.6, 5.7.
+**Status:** PARCIAL (5.6 teoria concluída em 10/12/2026; 5.7 em estudo, prática não confirmada) · **Itens:** PORT 5.6, 5.7.
 **Conteúdo literal e referência à verticalização:** 5.6: Regência verbal e nominal. [linha 14] · 5.7: Emprego do sinal indicativo de crase. [linha 15].
 **Fonte de ensino:** Gran Português + filtros por aula.
 **Controle didático:** agrupar contraste regência/crase. **Prática:** questões C/E no filtro do Gran e correção comentada.
