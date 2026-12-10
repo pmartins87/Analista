@@ -2,7 +2,7 @@
 
 - Candidato declarou leitura integral dos arts. 1º–103 e conclusão da bateria de 44 questões Gran (inclui itens fora do recorte; nota líquida não informada).
 - Verticalização: P1 8, 8.1, 8.2 e P2 3, 3.1 concluídos; revisões não presumidas. Mantidas demais linhas e apostilas multitemáticas.
-- APKG `Anki_RCCN_2026-12-10.apkg`: 45 cartões C/E (24 oficiais, 21 inéditos), P1 14 e P2 31 nos baralhos canônicos; erros/dúvidas reforçados. Validação estrutural SQLite/ZIP e GUIDs únicos dentro do pacote; importação/sincronização e deduplicação frente à coleção local não verificadas. SHA-256 390f040f4dbef8b45272249953905380559e1cb3b431607852ceab79db98abd3.
+- APKG [Anki_RCCN_2026-12-10.apkg](https://drive.google.com/file/d/1cRifsDUtP-L7g554yHcnh7rOydWHzOM-/view?usp=drivesdk): 45 cartões C/E (24 oficiais, 21 inéditos), P1 14 e P2 31 nos baralhos canônicos; erros/dúvidas reforçados. Validação estrutural SQLite/ZIP e GUIDs únicos dentro do pacote; importação/sincronização e deduplicação frente à coleção local não verificadas. SHA-256 390f040f4dbef8b45272249953905380559e1cb3b431607852ceab79db98abd3.
 - Escopo: RCCN 1–71 e recorte P1 até 103, contrastes constitucionais e MP pertinentes a outros itens. Não computar conteúdos autônomos fora do edital.
 
 ## 24/11/2026 — Dúvida reportada: convocação de ministro x pedido escrito (Q4383604)
