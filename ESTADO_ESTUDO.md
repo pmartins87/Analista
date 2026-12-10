@@ -1,3 +1,9 @@
+## 10/12/2026 — Português: conclusão teórica de concordância
+
+Concluída exposição de P1-PORT 5.5; candidato pediu avanço e relatou erro em questão da bateria de 14, sem identificação do número ou placar integral disponível. Marcado Estudado? na linha 13; não presumidos oficiais literais resolvidas, Anki ou revisões. B11 parcial quanto à prática/correção. Iniciada regência (5.6), sem antecipar marcação. Plano mestre preservado.
+
+---
+
 ## 10/12/2026 — Português: regência nominal e ligação sintática
 
 Candidato questionou a ausência de 'de' em 'não há dúvida que' (Câmara 2012, Taquígrafo, item 76). Conferida prova original; Luft e Bechara admitem omissão antes de conjunção integrante em construções específicas. Confirmação direta CESPE TJBA Serventias edital 2004, prova 20/02/2005, cargo 1 caderno branco item 2, gabarito definitivo C (https://cdn.cebraspe.org.br/concursos/_antigos/2004/TJBASERVENTIAS2004/arquivos/GAB_DEFINITIVO_TJBA.PDF). Recomendada preposição explícita na discursiva. Candidato relatou erro no item inédito sobre 'a admiração dos alunos pelo professor': confundiu termo regente com substantivo interno ao complemento. Ambos os sintagmas preposicionados ligam-se a admiração, abstrato; alunos experienciadores/AA, professor alvo/CN. Não presumir resultado integral da bateria. Mantida verticalização; avanço para concordância sem marcar estudo ainda não confirmado.
