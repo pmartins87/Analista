@@ -217,7 +217,7 @@ P3 depois de CPOL e processo; exercícios oficiais por tema e reparo de PAD.
 **Controle didático:** ensino dirigido é obrigatório se vídeo superficial. **Prática:** questões C/E no filtro do Gran e correção comentada.
 
 ### B30 · Português — ortografia e tempos/modos verbais
-**Status:** PENDENTE · **Itens:** PORT 3, 4.2.
+**Status:** PARCIAL (teoria concluída em 10/12/2026; questões e revisão não confirmadas) · **Itens:** PORT 3, 4.2.
 **Conteúdo literal e referência à verticalização:** 3: Domínio da ortografia. [linha 4] · 4.2: Emprego de tempos e modos verbais. [linha 7].
 **Fonte de ensino:** Gran Elias Santana: Ortografia; Empregos/Correlação dos tempos verbais + filtros.
 **Controle didático:** passar direto a questões se já dominar. **Prática:** questões C/E no filtro do Gran e correção comentada.
