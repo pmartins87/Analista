@@ -1,3 +1,10 @@
+## 10/12/2026 — RCCN concluído
+
+- Candidato declarou leitura integral dos arts. 1º–103 e conclusão da bateria de 44 questões Gran (inclui itens fora do recorte; nota líquida não informada).
+- Verticalização: P1 8, 8.1, 8.2 e P2 3, 3.1 concluídos; revisões não presumidas. Mantidas demais linhas e apostilas multitemáticas.
+- APKG `Anki_RCCN_2026-12-10.apkg`: 45 cartões C/E (24 oficiais, 21 inéditos), P1 14 e P2 31 nos baralhos canônicos; erros/dúvidas reforçados. Validação estrutural SQLite/ZIP e GUIDs únicos dentro do pacote; importação/sincronização e deduplicação frente à coleção local não verificadas. SHA-256 390f040f4dbef8b45272249953905380559e1cb3b431607852ceab79db98abd3.
+- Escopo: RCCN 1–71 e recorte P1 até 103, contrastes constitucionais e MP pertinentes a outros itens. Não computar conteúdos autônomos fora do edital.
+
 ## 24/11/2026 — Dúvida reportada: convocação de ministro x pedido escrito (Q4383604)
 
 **Dúvida relatada pelo candidato (não equivale a acerto/erro formalmente conferido em bateria):** supôs que o pedido escrito de informação da comissão poderia ser enviado sem passar pela Mesa, e que a convocação presencial exigia intermediação da Mesa. **Correção normativa:** RICD art. 24, IV: comissão convoca ministro para prestar pessoalmente informações sobre assunto determinado; art. 24, V: comissão encaminha **através da Mesa** pedidos escritos de informação. A Mesa tem competência de apreciar/encaminhar pedidos (art. 15, XIII); arts. 115 e 116 disciplinam despacho e encaminhamento pelo Primeiro-Secretário, com prazo constitucional de 30 dias para atendimento; CF art. 50 caput e § 2º reforça a diferença. RICD art. 219, §§ 1º–2º é **apoio de aplicação temática**, fora do recorte literal autônomo do RICD: convocação por deliberação do colegiado, comunicada ao ministro por ofício do Presidente da Comissão (ou Primeiro-Secretário se da Câmara). **Para Anki futuro, se houver ganho:** contraste C/E contextual com atenção a 'convocação pessoal ≠ pedido escrito via Mesa'; não marcar Anki, revisão, questão oficial resolvida ou verticalização como executadas.
