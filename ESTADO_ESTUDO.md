@@ -1,3 +1,9 @@
+## 10/12/2026 — Português: resultado SE e revisão de pontuação
+
+Bateria inédita de SE efetivamente respondida: 14/15, 13 pontos líquidos; único erro item 10 (pronome reflexivo em função de objeto indireto: João se reservou o direito = reservou a si mesmo). Todas as distinções apassivadora/indeterminação acertadas. Reforço pontual, sem repetir bloco inteiro. Candidato reiterou preferência por questões oficiais. Revisão de P1-PORT 5.4 em curso; cobertura anterior A014 mantida; questões oficiais/revisões espaçadas/Anki novos não presumidos.
+
+---
+
 ## 10/12/2026 — Português: funções sintáticas e dificuldade com SE
 
 Na revisão direta no chat, candidato respondeu corretamente os 8 itens inéditos de funções sintáticas (8/8, 8 pontos líquidos; estado da atividade interativa observado). Declarou maior dificuldade na classificação do SE. Relatou compreensão do adjunto adnominal por caracterização/especificação/delimitação e do aposto explicativo; complementado o critério pela distinção entre modificação nominal e complemento argumental, inclusive ambiguidades. Ensino dirigido de SE e 15 itens inéditos apresentados; resolução ainda não confirmada. Referência oficial adicional: SEDUC/AL Professor Português 18/10/2026, item 63, gabarito definitivo E. Nenhuma marcação de questão oficial, Anki ou revisão espaçada efetuada; itens 5.1–5.4 já estudados, item-pai 5 permanece pendente até 5.5–5.8.
