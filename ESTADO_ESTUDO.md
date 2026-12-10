@@ -1,3 +1,9 @@
+## 10/12/2026 — Português: regência concluída e início de crase
+
+Candidato avançou após esclarecimento de regência verbal/nominal, relativos e onde/aonde. Marcado P1-PORT 5.6 (linha 14) como estudado; placar integral e questões oficiais não confirmados. B19 parcial: crase em estudo (5.7), sem presumir conclusão. Ordem do plano mestre preservada.
+
+---
+
 ## 10/12/2026 — Português: identificação de erro de concordância e dúvida de regência
 
 Candidato identificou o erro da bateria de concordância: item 12, inédito, 'Vossa Excelência deverá apresentar vosso parecer' (E; correto seu parecer, terceira pessoa gramatical). Placar integral não confirmado. Dúvida sobre 'Machado de Assis ou o Bruxo do Cosme Velho': coordenação por equivalência admite singular; leitura apositiva explicativa recomenda isolamento por vírgulas. Dúvida onde/aonde no item adaptado de regência: candidato acertou inadequação de aonde, questionou onde. Reconferido item 10 original SEEC/DF Auditor-Fiscal 2020, caderno X, texto CG1A1-I (empresas nas quais investem), justificativa oficial C para prejuízo à correção ao substituir por aonde: investir em, não a. Julgamento de onde não consta da justificativa; explicar adicionalmente antecedente com valor locativo versus entidade que recebe investimento, sem atribuir conclusão à banca. Fonte: https://cdn.cebraspe.org.br/concursos/seec_auditor_19/arquivos/MATRIZ_504_SEECDF001_JUSTIFICATIVA.PDF#page=3. Não presumir resultado integral da bateria de regência nem marcar 5.6 antes do fechamento confirmado.
