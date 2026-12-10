@@ -59,12 +59,16 @@ Sessões de RICD, RCCN, iniciativa, papel do Legislativo e conclusão do materia
 **Controle didático:** parental 2 após recorte P2 completo confirmado. **Prática:** questões C/E no filtro do Gran e correção comentada.
 
 ### B06 · RCCN P2 — organização, sessões conjuntas e processo (arts. 1º–71)
+
+**Concluído em 10/12/2026** — leitura do RCCN declarada pelo candidato; bateria Gran realizada; APKG gerado. Revisões não presumidas.
 **Status:** PENDENTE · **Itens:** PROC 3, 3.1.
 **Conteúdo literal e referência à verticalização:** 3: Regimento Comum do Congresso Nacional. [linha 171] · 3.1: Resolução nº 1/1970 – CN e suas alterações (arts. 1º a 71). [linha 172].
 **Fonte de ensino:** Gran seção RCCN, norma oficial arts. 1–71; contrastes com RICD.
 **Controle didático:** não usar só vídeo genérico. **Prática:** questões C/E no filtro do Gran e correção comentada.
 
 ### B07 · RCCN P1 — Título I e Título IV, caps. II e III até art. 103
+
+**Concluído em 10/12/2026** — leitura do RCCN declarada pelo candidato; bateria Gran realizada; APKG gerado. Revisões não presumidas.
 **Status:** PENDENTE · **Itens:** CONST 8, 8.1, 8.2.
 **Conteúdo literal e referência à verticalização:** 8: Regimento Comum do Congresso Nacional. [linha 82] · 8.1: Título I. [linha 83] · 8.2: Título IV, Capítulo II e Capítulo III (até art. 103). [linha 84].
 **Fonte de ensino:** RCCN oficial no recorte específico; Gran RCCN quando aderente.
