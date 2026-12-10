@@ -1,3 +1,9 @@
+## 10/12/2026 — Português: identificação de erro de concordância e dúvida de regência
+
+Candidato identificou o erro da bateria de concordância: item 12, inédito, 'Vossa Excelência deverá apresentar vosso parecer' (E; correto seu parecer, terceira pessoa gramatical). Placar integral não confirmado. Dúvida sobre 'Machado de Assis ou o Bruxo do Cosme Velho': coordenação por equivalência admite singular; leitura apositiva explicativa recomenda isolamento por vírgulas. Dúvida onde/aonde no item adaptado de regência: candidato acertou inadequação de aonde, questionou onde. Reconferido item 10 original SEEC/DF Auditor-Fiscal 2020, caderno X, texto CG1A1-I (empresas nas quais investem), justificativa oficial C para prejuízo à correção ao substituir por aonde: investir em, não a. Julgamento de onde não consta da justificativa; explicar adicionalmente antecedente com valor locativo versus entidade que recebe investimento, sem atribuir conclusão à banca. Fonte: https://cdn.cebraspe.org.br/concursos/seec_auditor_19/arquivos/MATRIZ_504_SEECDF001_JUSTIFICATIVA.PDF#page=3. Não presumir resultado integral da bateria de regência nem marcar 5.6 antes do fechamento confirmado.
+
+---
+
 ## 10/12/2026 — Português: conclusão teórica de concordância
 
 Concluída exposição de P1-PORT 5.5; candidato pediu avanço e relatou erro em questão da bateria de 14, sem identificação do número ou placar integral disponível. Marcado Estudado? na linha 13; não presumidos oficiais literais resolvidas, Anki ou revisões. B11 parcial quanto à prática/correção. Iniciada regência (5.6), sem antecipar marcação. Plano mestre preservado.
