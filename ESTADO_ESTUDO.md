@@ -1,3 +1,9 @@
+## 10/12/2026 — Português: regência nominal e ligação sintática
+
+Candidato questionou a ausência de 'de' em 'não há dúvida que' (Câmara 2012, Taquígrafo, item 76). Conferida prova original; Luft e Bechara admitem omissão antes de conjunção integrante em construções específicas. Confirmação direta CESPE TJBA Serventias edital 2004, prova 20/02/2005, cargo 1 caderno branco item 2, gabarito definitivo C (https://cdn.cebraspe.org.br/concursos/_antigos/2004/TJBASERVENTIAS2004/arquivos/GAB_DEFINITIVO_TJBA.PDF). Recomendada preposição explícita na discursiva. Candidato relatou erro no item inédito sobre 'a admiração dos alunos pelo professor': confundiu termo regente com substantivo interno ao complemento. Ambos os sintagmas preposicionados ligam-se a admiração, abstrato; alunos experienciadores/AA, professor alvo/CN. Não presumir resultado integral da bateria. Mantida verticalização; avanço para concordância sem marcar estudo ainda não confirmado.
+
+---
+
 ## 10/12/2026 — Português: escopo adverbial, predicativos e complementos nominais
 
 Bateria de pontuação no chat: 4/5 (3 pontos líquidos; 2/3 oficiais, 2/2 inéditas); erro no item 76, Câmara 2012, Taquígrafo, caderno CAMARA12_006_22, gabarito definitivo E reconferido. Reforço: deslocamento de adjunto entre orações pode alterar escopo; não presumir alteração em todo deslocamento. Referências de treino: IRBr 2017, caderno 327_IRBR_001_01, questão 10 item 1 (E); SERES/PE edital 2021, questão 6 (B na justificativa oficial; múltipla escolha). Dúvidas adicionais: verbo significativo + predicativo (chegou cansado) ≠ verbo de ligação (anda cansado no sentido de estar); adjunto adnominal/complemento nominal em medo do inimigo: experienciador/sujeito de temer versus alvo/objeto de temer. Não generalizar agente/paciente nem delimitação. Mantida cobertura e ordem do plano; sem presumir resolução dos novos exercícios ou revisão espaçada. Não auditada duplicação integral das referências em apostilas anteriores.
