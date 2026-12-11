@@ -1,3 +1,9 @@
+## 10/12/2026 — Português: crase e colocação pronominal
+
+Candidato solicitou avanço após aula de crase. Marcado P1-PORT 5.7 (linha 15) como estudado; B19 com cobertura teórica concluída, prática integral não confirmada. Início de 5.8/B32. Não presumir resultado das baterias interativas, questões oficiais literais, Anki ou revisões. Item-pai 5 continua pendente até fechamento de 5.8. A025 apenas planejada, sem apostila canônica identificada. Mantida sequência mestre.
+
+---
+
 ## 10/12/2026 — Português: regência concluída e início de crase
 
 Candidato avançou após esclarecimento de regência verbal/nominal, relativos e onde/aonde. Marcado P1-PORT 5.6 (linha 14) como estudado; placar integral e questões oficiais não confirmados. B19 parcial: crase em estudo (5.7), sem presumir conclusão. Ordem do plano mestre preservada.
