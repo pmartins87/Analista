@@ -229,7 +229,7 @@ P3 depois de CPOL e processo; exercícios oficiais por tema e reparo de PAD.
 **Controle didático:** parental 4 após 4.1–4.4. **Prática:** questões C/E no filtro do Gran e correção comentada.
 
 ### B32 · Português — colocação pronominal
-**Status:** EM CURSO (aula no chat iniciada em 10/12/2026) · **Itens:** PORT 5.8.
+**Status:** PARCIAL (teoria e bateria de 12/12 no chat concluídas; prática oficial literal/Gran não confirmada) · **Itens:** PORT 5.8.
 **Conteúdo literal e referência à verticalização:** 5.8: Colocação dos pronomes átonos. [linha 16].
 **Fonte de ensino:** Gran Português: pronomes; regra, exceção e colocação + C/E.
 **Controle didático:** atenção a correção x sentido. **Prática:** questões C/E no filtro do Gran e correção comentada.
@@ -241,7 +241,7 @@ P3 depois de CPOL e processo; exercícios oficiais por tema e reparo de PAD.
 **Controle didático:** parental 5 no fechamento. **Prática:** questões C/E no filtro do Gran e correção comentada.
 
 ### B34 · Português — semântica e substituição de termos
-**Status:** PENDENTE · **Itens:** PORT 6.1, 6.2.
+**Status:** EM CURSO · **Itens:** PORT 6.1, 6.2.
 **Conteúdo literal e referência à verticalização:** 6.1: Significação das palavras. [linha 18] · 6.2: Substituição de palavras ou de trechos de texto. [linha 19].
 **Fonte de ensino:** Gran reescrita e semântica; questões C/E sobre sentido e correção.
 **Controle didático:** parental 6 somente após 6.3 e 6.4. **Prática:** questões C/E no filtro do Gran e correção comentada.
