@@ -1,3 +1,9 @@
+## 11/12/2026 — Português: fechamento de morfossintaxe e início de reescrita
+
+Candidato concluiu a bateria de colocação pronominal com 12/12 (12 pontos líquidos; 2 adaptações de oficiais e 10 inéditas), estado interativo observado. Dúvida sobre 'lhe ajudar': na norma formal tradicional, ajudar alguém exige OD (o/a; te também pode funcionar como OD); recomendados ajudá-lo/ajudá-la. Fonte: https://ciberduvidas.iscte-iul.pt/consultorio/perguntas/posso-ajudar-e-pronomes-pessoais/37959. Marcados 5.8 e item-pai 5 no Edital Verticalizado, preservada data inicial do pai. B32 parcial apenas quanto à prática oficial/Gran não confirmada; B34 em estudo (6.1–6.2), sem alteração da ordem mestre. Nenhuma revisão espaçada ou Anki presumidos.
+
+---
+
 ## 10/12/2026 — Português: crase e colocação pronominal
 
 Candidato solicitou avanço após aula de crase. Marcado P1-PORT 5.7 (linha 15) como estudado; B19 com cobertura teórica concluída, prática integral não confirmada. Início de 5.8/B32. Não presumir resultado das baterias interativas, questões oficiais literais, Anki ou revisões. Item-pai 5 continua pendente até fechamento de 5.8. A025 apenas planejada, sem apostila canônica identificada. Mantida sequência mestre.
