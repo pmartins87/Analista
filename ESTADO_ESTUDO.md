@@ -1,3 +1,9 @@
+## 11/12/2026 — Português: conclusão da primeira passagem
+
+Bateria de reescrita: 11/12, 10 pontos líquidos (4 adaptações de oficiais, 8 inéditas); único erro item 2, equivalência em voga/na moda. Candidato explicou que leu como comparação entre popular e na moda, portanto erro de leitura do comando segundo seu relato; equivalência esclarecida. Orientação: identificar expressão original, substituta e critério exigido antes de julgar. Cobertura teórica integral P1-PORT 6 e 6.1–6.4 registrada nas linhas 17–21; Português 20/20 itens/subitens na primeira passagem. B34/B36 parciais quanto à prática oficial literal/Gran não confirmada. Não presumir Anki/revisões espaçadas. Preservado plano mestre; próximo conteúdo na leitura sequencial do edital P1 é Inglês, com itens 1 e 2 já estudados e 3 pendente.
+
+---
+
 ## 11/12/2026 — Português: fechamento de morfossintaxe e início de reescrita
 
 Candidato concluiu a bateria de colocação pronominal com 12/12 (12 pontos líquidos; 2 adaptações de oficiais e 10 inéditas), estado interativo observado. Dúvida sobre 'lhe ajudar': na norma formal tradicional, ajudar alguém exige OD (o/a; te também pode funcionar como OD); recomendados ajudá-lo/ajudá-la. Fonte: https://ciberduvidas.iscte-iul.pt/consultorio/perguntas/posso-ajudar-e-pronomes-pessoais/37959. Marcados 5.8 e item-pai 5 no Edital Verticalizado, preservada data inicial do pai. B32 parcial apenas quanto à prática oficial/Gran não confirmada; B34 em estudo (6.1–6.2), sem alteração da ordem mestre. Nenhuma revisão espaçada ou Anki presumidos.
