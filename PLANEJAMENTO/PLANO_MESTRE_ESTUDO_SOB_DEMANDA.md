@@ -241,7 +241,7 @@ P3 depois de CPOL e processo; exercícios oficiais por tema e reparo de PAD.
 **Controle didático:** parental 5 no fechamento. **Prática:** questões C/E no filtro do Gran e correção comentada.
 
 ### B34 · Português — semântica e substituição de termos
-**Status:** EM CURSO · **Itens:** PORT 6.1, 6.2.
+**Status:** PARCIAL (teoria concluída e bateria conjunta 11/12 em 11/12/2026; prática oficial literal/Gran não confirmada) · **Itens:** PORT 6.1, 6.2.
 **Conteúdo literal e referência à verticalização:** 6.1: Significação das palavras. [linha 18] · 6.2: Substituição de palavras ou de trechos de texto. [linha 19].
 **Fonte de ensino:** Gran reescrita e semântica; questões C/E sobre sentido e correção.
 **Controle didático:** parental 6 somente após 6.3 e 6.4. **Prática:** questões C/E no filtro do Gran e correção comentada.
@@ -253,7 +253,7 @@ P3 depois de CPOL e processo; exercícios oficiais por tema e reparo de PAD.
 **Controle didático:** parental 6 no fechamento. **Prática:** questões C/E no filtro do Gran e correção comentada.
 
 ### B36 · Português — reestruturação e reescrita de textos
-**Status:** PENDENTE · **Itens:** PORT 6.3, 6.4, 6.
+**Status:** PARCIAL (teoria concluída e bateria conjunta 11/12 em 11/12/2026; prática oficial literal/Gran não confirmada) · **Itens:** PORT 6.3, 6.4, 6.
 **Conteúdo literal e referência à verticalização:** 6.3: Reorganização da estrutura de orações e de períodos do texto. [linha 20] · 6.4: Reescrita de textos de diferentes gêneros e níveis de formalidade. [linha 21] · 6: Reescrita de frases e parágrafos do texto. [linha 17].
 **Fonte de ensino:** Gran reescrita + exercícios Cebraspe.
 **Controle didático:** parental 6 no fechamento. **Prática:** questões C/E no filtro do Gran e correção comentada.
