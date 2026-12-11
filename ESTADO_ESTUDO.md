@@ -1,3 +1,9 @@
+## 11/12/2026 — Anki Português: revisão dirigida
+
+Solicitação expressa de consolidação de todo o Português estudado, com foco nas dúvidas e erros. [APKG](https://drive.google.com/file/d/1QhqBsa3xUfAAouL7XtpBEOajBDY5jRov/view?usp=drivesdk) criado e publicado (133 C/E, 54 prioritários, 14 oficiais TRF6/2025 com gabarito definitivo, 119 inéditas; não atingido predomínio oficial). [Índice](anki/PORTUGUES_REVISAO_DIRIGIDA_2026-12-11_INDEX.md) registra cobertura, fontes, hash e auditoria. Arquivo complementar no baralho canônico; sem substituir pacotes anteriores. Validação estrutural e visual amostral; importação e deduplicação com coleção local não confirmadas. Não presumir revisões nem alterar cobertura/roadmap.
+
+---
+
 ## 11/12/2026 — Português: conclusão da primeira passagem
 
 Bateria de reescrita: 11/12, 10 pontos líquidos (4 adaptações de oficiais, 8 inéditas); único erro item 2, equivalência em voga/na moda. Candidato explicou que leu como comparação entre popular e na moda, portanto erro de leitura do comando segundo seu relato; equivalência esclarecida. Orientação: identificar expressão original, substituta e critério exigido antes de julgar. Cobertura teórica integral P1-PORT 6 e 6.1–6.4 registrada nas linhas 17–21; Português 20/20 itens/subitens na primeira passagem. B34/B36 parciais quanto à prática oficial literal/Gran não confirmada. Não presumir Anki/revisões espaçadas. Preservado plano mestre; próximo conteúdo na leitura sequencial do edital P1 é Inglês, com itens 1 e 2 já estudados e 3 pendente.
