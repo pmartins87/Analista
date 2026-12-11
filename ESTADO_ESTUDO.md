@@ -1,3 +1,9 @@
+## 11/12/2026 — Inglês: lacunas lexicais relatadas antes da bateria Taquígrafo 2012
+
+Candidato relatou confundir given that (causa/premissa; transcrição da fala 'give and get') com provided that (condição), desconhecer ou não dominar thereby, whereas (também pronúncia), thereof (acertou item por contexto sem saber o sentido), convey e whereby. Reforçar em contexto institucional, contraste causa/condição, consequência/mecanismo, referenciação formal e polissemia; família there-/where- e locuções de alto valor. Incluir no próximo APKG de Inglês quando solicitado, sem duplicar o banco lexical existente; não presumir erro em item adicional, resolução da bateria 2012, importação, revisão ou fechamento de ING 3. Sem alteração do plano mestre.
+
+---
+
 ## 11/12/2026 — Inglês: Câmara 2026 Policial Legislativo, diagnóstico
 
 Candidato informou 11/12, 10 pontos líquidos, sem brancos ou dúvidas, erro item 33. Conferidos caderno 175_CDPLF_CG1_01 e imagem do gabarito definitivo (27–38: C C E E C C E C E C E E). Item 33 E: given that introduz causa/premissa; to the effect that introduz teor da mensagem, não causa. Reforçar contraste em Anki futuro sob solicitação. Acumulado desta sequência: 25/28 (89,3%), dos quais oficiais 22/25 (88%), inéditas 3/3. Próxima bateria selecionada: CESPE/UnB Câmara 2012 Taquígrafo Legislativo, CAMARA12_CB3_05, itens 1–13 válidos (E E C C E E C C C E E C E), prova https://cdn.cebraspe.org.br/concursos/CD_12_AT/arquivos/CAMARA12_CB3_05.pdf#page=3 e definitivo https://cdn.cebraspe.org.br/concursos/CD_12_AT/arquivos/Gab_definitivo_CAMARA12_CB3_05.pdf. Temas gerais: absenteísmo escolar e estacionamento. Não presumir resolução. ING 3 permanece pendente; meta 30–50 oficiais, sem presumir domínio ou Anki. 
