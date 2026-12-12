@@ -4,7 +4,9 @@
 
 **Prova:** 17/01/2027. **Objetivo:** primeira passagem idealmente até 30/11/2026, se houver execução suficiente; não sacrificar estudo, nem inferir média de horas. Sem datas fixas, sem dívidas por dias sem estudo. À pergunta diária, indicar apenas o primeiro bloco ainda pendente ou sua parte residual, com links verdadeiros da grade atualizada + filtro de questões por aula; se sobrar tempo, oferecer o próximo bloco. Acelerar vídeo em 2,5–3× quando inteligível, ou usar PDF, resumo e degravação da aula; questões imediatamente depois. A aula não substitui a fonte oficial no recorte normativo.
 
-**Modo de execução vigente (10/11/2026):** VIDEOAULAS do Gran são o meio didático principal, no ritmo/velocidade escolhido pelo candidato. O candidato informa quais aulas assistiu. Para cada uma, ler sua degravação da pasta Gran no Drive para **espelhar o conteúdo real**, selecionar C/E oficiais aderentes e produzir Anki quando solicitado; auditar o que a aula NÃO cobriu do edital e ensinar somente a lacuna de alto retorno. PDFs/degravações são referência, não estudo primário obrigatório; se o documento for apenas slide, não fingir que é degrav. Não presumir estudo/conclusão/cobertura por simples indicação de aula. **A ordem B01–B50 e os critérios de cobertura permanecem** até nova evidência concreta; não criar cronograma alternativo.
+**Revisão integral no chat — 12/12/2026:** Revisão integral no chat (12/12): seguir ordem do edital, inclusive itens estudados; diagnóstico breve nos cobertos, ensino integral nos pendentes, aprofundar lacunas. Preservar histórico e plano mestre; Português/Inglês e ADM 2.2 recém-revisados não repetir agora. Gran: apoio/alternativa.
+
+**Modo anterior (10/11/2026; Gran disponível como alternativa):** VIDEOAULAS do Gran são o meio didático principal, no ritmo/velocidade escolhido pelo candidato. O candidato informa quais aulas assistiu. Para cada uma, ler sua degravação da pasta Gran no Drive para **espelhar o conteúdo real**, selecionar C/E oficiais aderentes e produzir Anki quando solicitado; auditar o que a aula NÃO cobriu do edital e ensinar somente a lacuna de alto retorno. PDFs/degravações são referência, não estudo primário obrigatório; se o documento for apenas slide, não fingir que é degrav. Não presumir estudo/conclusão/cobertura por simples indicação de aula. **A ordem B01–B50 e os critérios de cobertura permanecem** até nova evidência concreta; não criar cronograma alternativo.
 
 **Bootstrap:** reler `CONSTITUICAO_PROJETO.md`, `ESTADO_ESTUDO.md` e `Edital Verticalizado` antes do plano; conferir o edital e fontes oficiais nas matérias normativas; consultar novos uploads/alterações do Gran periodicamente. Grade inventariada no curso Gran 211511 em 02/11/2026: 699 entradas, 678 links distintos. Títulos genéricos não comprovam ensino; caso necessário, oferecer conteúdo dirigido sem apostila diária obrigatória. Não inventar URLs: recuperar da grade e conferir.
 
@@ -41,7 +43,7 @@ Sessões de RICD, RCCN, iniciativa, papel do Legislativo e conclusão do materia
 **Controle didático:** pendência A017. **Prática:** questões C/E no filtro do Gran e correção comentada.
 
 ### B03 · Administrativo — parecer, agentes públicos, cargo, emprego, função e requisição
-**Status:** PENDENTE · **Itens:** ADM 2.2, 3.1, 3.2, 3.3.
+**Status:** EM CURSO (ADM 2.2 concluído 12/12; 3.1–3.3 pendentes) · **Itens:** ADM 2.2, 3.1, 3.2, 3.3.
 **Conteúdo literal e referência à verticalização:** 2.2: Parecer: responsabilidade do emissor do parecer. [linha 30] · 3.1: Disposições constitucionais aplicáveis. [linha 32] · 3.2: Cargo, emprego e função pública. [linha 33] · 3.3: Requisição. [linha 34].
 **Fonte de ensino:** A017 canônica; Gran Agentes Públicos; norma oficial.
 **Controle didático:** ainda não concluir ADM 3: falta 3.4. **Prática:** questões C/E no filtro do Gran e correção comentada.
