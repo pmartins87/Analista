@@ -330,7 +330,7 @@ Certificar todos os subitens com leitura, correção e questões; aplicar simula
 **Controle didático:** parental 10 no fechamento. **Prática:** questões C/E no filtro do Gran e correção comentada.
 
 ### B48 · Inglês — usos contemporâneos, textos e locuções
-**Status:** PENDENTE · **Itens:** ING 3.
+**Status:** CONCLUÍDO (primeira passagem e prática oficial realizadas; 33/38 oficiais, 10/10 reforço final inédito; revisão/Anki pendentes) · **Itens:** ING 3.
 **Conteúdo literal e referência à verticalização:** 3: Conhecimento e uso das formas contemporâneas da linguagem inglesa. [linha 24].
 **Fonte de ensino:** Gran Inglês, textos com questões C/E; anki lexical existente.
 **Controle didático:** não reestudar itens 1–2 já feitos. **Prática:** questões C/E no filtro do Gran e correção comentada.
