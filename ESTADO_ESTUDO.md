@@ -1,3 +1,9 @@
+## 12/12/2026 — ADM 2/2.1 revisados
+
+Resultado 7/9, 5 líquidos, 4/5 oficiais, erros 5 (PLF 2026 item 69, gabarito C) e 9 inédita (gabarito E); dúvidas 2,5,9; nenhum branco. Usuário explicitou raciocínio: controle judicial depende de provocação (correto, mas item 53 Analista 2026 trata de sujeição ao controle, não iniciativa); acreditava contagem decadencial desde obrigação de pagar (art.54 §1º fixa percepção do primeiro pagamento nos efeitos patrimoniais contínuos); acreditava competência como vício insanável (competência não exclusiva e forma não essencial em regra sanáveis; finalidade, motivo e objeto em regra insanáveis; art.55 condições cumulativas). Cadernos originais reabertos e imagens dos itens conferidas; gabarito Analista imagem confirmada, PLF texto definitivo confirmado (screenshot do gabarito indisponível). Lei 9.784 arts.54–55, CPC art.2 e compêndio AGU consultados. Reforço breve dirigido antes de ADM 3/3.1; Anki sob solicitação. Preservar histórico, sem presumir D+1/7/21.
+
+---
+
 ## 12/12/2026 — ADM 1.2 revisado
 
 Candidato relatou 7/9, 6 líquidos, 1 erro (questão 1, MC 2013 item 92), 1 branco (7), dúvidas 2,5,7; oficiais 4/5. Caderno MC13_022_25 p.2 e definitivo reabertos, 92–95 C C E E; Câmara PLF 2026 item66 E reaberto. Reforço: concessão descentraliza por colaboração/delegação; outorga x delegação; personalidade jurídica x judiciária (STJ Súmula 525, direitos institucionais); vinculação/controle finalístico x hierarquia e autotutela (dificuldade recorrente). Anki sob solicitação. Próximo ADM 2/2.1: A012 canônica relida; edital consolidado até 18/11 p.52, Lei 9.784/99 arts.11–15,22,50,53–55, Lei 4.717/65 art.2 e Súmula 473 conferidos. Seleção Câmara 08/03/2026 52–54 C C E e Câmara PLF 26/04/2026 67 E,69 C; gabaritos definitivos e imagens conferidos. Quatro inéditas de complemento; sem presunção de resolução ou deduplicação total. Não repetir ADM 2.2 imediatamente; próximo ADM 3 após correção.
