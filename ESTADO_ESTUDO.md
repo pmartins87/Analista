@@ -1,3 +1,9 @@
+## 12/12/2026 — Inglês: APKG complementar publicado
+
+Solicitação expressa atendida: [74 cartões C/E inéditos](https://drive.google.com/file/d/1pXe2egYKvc17fKfbeBFF5HEd_RFg1rW2/view?usp=drivesdk), 31 prioritários, 39 C/35 E. [Índice](anki/INGLES_REVISAO_DIRIGIDA_2026-12-12_INDEX.md). Quatro pacotes anteriores inspecionados (269 registros); frentes novas e GUIDs distintos, reforços em contextos novos. Fontes oficiais reabertas; não reproduzidos integralmente textos protegidos, sem predomínio de oficiais literais. ZIP/SQLite e metadados do Drive conferidos; importação e revisão não confirmadas. Anki criado; primeira passagem já concluída e roadmap preservado. Próximo item ADM 2.2.
+
+---
+
 ## 12/12/2026 — Inglês: primeira passagem concluída
 
 Candidato respondeu 10/10 na bateria final inédita de transcrição/IA e redação legislativa, sem erros, brancos ou dúvidas; estado interativo confirma as respostas. Reforços: given that/provided that, whereby/thereby, whereas, thereof, convey, to the effect that, overlook e rule out. Acumulado desta sequência: 46/51 (90,2%; 42 pontos líquidos; 4 erros, 1 branco), dos quais 33/38 oficiais (86,8%; 29 líquidos) e 13/13 inéditas. Meta inicial de 90% nas oficiais não atingida; encerramento da primeira passagem por cobertura, recuperação imediata das lacunas em contextos novos e custo de oportunidade diante de 108 itens restantes. Não equiparar acerto imediato a retenção duradoura. ING 3/B48 concluído; Estudado? e Questões Cebraspe? registrados, sem presumir Anki/revisões. Erros e dúvidas anteriores preservados para APKG sob solicitação; não substituir banco anterior. Próximo estudo na sequência de leitura do edital: ADM 2.2 (parecer: responsabilidade do emissor), sem alterar a ordem do plano mestre. Observação: item-pai ADM 2 já consta marcado apesar de 2.2 pendente; auditar no fechamento da matéria.
