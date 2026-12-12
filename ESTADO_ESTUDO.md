@@ -1,3 +1,9 @@
+## 12/12/2026 — ADM 2.2 concluído; revisão integral autorizada
+
+Parecer: 11/12, 11 líquidos, nenhum erro, branco 5 (art.42, caput, Lei 9.784/99: norma especial ou comprovada necessidade de maior prazo, sem prorrogação fixa); dúvida 1 (consulta obrigatória não vinculante: vencido prazo, poderá prosseguir sem parecer, responsabilidade preservada; vinculante impede prosseguimento). Art.42 conferido na fonte oficial. Bateria 2 adaptadas e 10 inéditas, não marcar questões oficiais. Anki futuro sob solicitação. Candidato decidiu rever todo edital, inclusive já estudado, pelo método do chat. Retomar ADM 1 (A003 lida), depois 1.1, 1.2, 2/2.1, saltar repetição imediata de 2.2, seguir 3. Português/Inglês recém-revisados não reiniciados agora; preservar histórico e diagnóstico curto, sem cronograma paralelo. Questões selecionadas ADM 1: MI 2013 Analista Técnico Administrativo, 101–104 (C E C E); STJ 2015 Técnico Administrativo, 51–53 (C C E); fontes originais e gabaritos definitivos consultados; não resolvidos, deduplicação integral antiga não certificada.
+
+---
+
 ## 12/12/2026 — Inglês: APKG complementar publicado
 
 Solicitação expressa atendida: [74 cartões C/E inéditos](https://drive.google.com/file/d/1pXe2egYKvc17fKfbeBFF5HEd_RFg1rW2/view?usp=drivesdk), 31 prioritários, 39 C/35 E. [Índice](anki/INGLES_REVISAO_DIRIGIDA_2026-12-12_INDEX.md). Quatro pacotes anteriores inspecionados (269 registros); frentes novas e GUIDs distintos, reforços em contextos novos. Fontes oficiais reabertas; não reproduzidos integralmente textos protegidos, sem predomínio de oficiais literais. ZIP/SQLite e metadados do Drive conferidos; importação e revisão não confirmadas. Anki criado; primeira passagem já concluída e roadmap preservado. Próximo item ADM 2.2.
