@@ -1,0 +1,9 @@
+# Inglês — revisão dirigida — 12/12/2026
+
+[APKG complementar](https://drive.google.com/file/d/1pXe2egYKvc17fKfbeBFF5HEd_RFg1rW2/view?usp=drivesdk) · 74 notas/cartões inéditos C/E, 31 prioritários, 39 C/35 E. Baralho canônico `Analista::P1::Inglês`, ID 1791662637253 (extraído do banco 210 revisado). 29.074 bytes, SHA-256 9e429a48e8e6033a465a79988605aa39951938f9e44cc1a1dc8d3334b21dfbde, confirmado no Drive.
+
+## Conteúdo
+18 expressões formais; 15 léxico parlamentar; 13 polissemia/lexical; 10 registro e IA; 8 conectores; 5 gramática; 5 interpretação. Prioridade: erros/dúvidas nos itens Câmara 2026 Analista 31,34,35; PLF 33 e dúvida lexical no 38; Taquígrafo 2012 3,6,8,9,10; TCE/RN 16. Contrastes given that/provided that, to the effect that/because, whereby/thereby, thereof, whereas, convey, mock, until recently, read participial, present perfect, atribuição temporal e intenção inferida. Cada frente traz texto e assertiva inéditos; verso com tradução de ambos, explicação, exemplo e fonte. Os quatro cadernos oficiais foram reabertos visualmente e os links estão nos cartões relacionados; não reproduzidos textos integrais protegidos. Predomínio oficial literal não atingido (0 oficiais; 74 inéditas, treino dirigido, não simulado).
+
+## Controle
+Comparados 269 registros de notas dos quatro pacotes A007/A015/A016 e banco lexical revisado de 210; excluídas coincidências textuais integrais e GUIDs. Reforços de mecanismos antigos apenas em novos contrastes/contextos, especialmente lacunas relatadas; não certifica deduplicação semântica total nem coleção instalada. Nenhum APKG antigo substituído. ZIP CRC, SQLite integrity_check, 74 GUIDs únicos, relações notas/cartões/modelo/baralho, cards.lapses, quatro campos por nota e revlog vazio verificados. Modelo próprio, CSS claro/escuro; importação e renderização no AnkiDroid não testadas. Anki criado, não presumir revisão nem sincronização. Não altera cobertura nem plano de estudo.
