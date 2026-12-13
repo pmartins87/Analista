@@ -1,8 +1,15 @@
 # CONSTITUIÇÃO DO PROJETO — ANALISTA REGISTRO E REDAÇÃO
 
-Versão: 1.30  
-Data: 12/12/2026  
+Versão: 1.31  
+Data: 13/12/2026  
 Status: **NORMA MÁXIMA DO PROJETO**
+
+## Revisão por questões — decisão de 13/12/2026
+Aplica-se desde ADM 3.4 e prevalece sobre permissões anteriores de substituir uma questão por insuficiência da aula. Em cada retomada ler também as decisões e pendências do estado e do plano mestre. Registrar estudo, decisões, lacunas, dúvidas e erros no GitHub e nos controles, sem presumir execução.
+- Seleção por aderência e vigência. Câmara recente → Legislativo Cebraspe 2024–2026 → demais cargos superiores Cebraspe 2024–2026 → 2020–2023 → anteriores a 2020 só para lacuna relevante documentada → inéditas para lacunas remanescentes. Registrar busca e motivo das exceções. Mesmo órgão não basta.
+- Ler o conjunto temático completo, inclusive itens vizinhos e casos compartilhados. Confrontar com o edital e a aula. Se questão válida e pertinente expõe lacuna, complementar teoria e incluir a questão. Nunca filtrar pelo que acabou de ser explicado. Se inviável usar o original, justificar e preservar o conteúdo com outra questão. Registrar destino de pendências sem ampliar o edital.
+- Chat: painel interativo na conversa, C/E/em branco e dúvida independente por item, correção comentada e resumo copiável. Oficiais no caderno original vinculado com página, cargo, ano e número, marcação no chat. Inéditas integrais. Preservar regras específicas de PDF/APKG.
+- Distinguir fixação imediata de retenção. Nas revisões já previstas, combinar temas anteriores com itens distintos, sem antecipar teses. Registrar resultados separados. Item já comentado não entra como acerto independente. Sem alteração no Mapa 106.
 
 Este arquivo contém as diretrizes permanentes do projeto de preparação para o concurso da Câmara dos Deputados — Analista Legislativo — Especialidade Registro e Redação.
 
@@ -491,7 +498,7 @@ Nenhum chat pode inventar uma sequência paralela.
 
 **Correção material A013 — ensino de protocolos (18/10/2026):** o candidato leu as páginas 8–9 de TI e não conseguiu distinguir SMTP, IMAP e POP3 nem explicar as siglas e um uso concreto. A explicação original enunciava funções, mas não ensinava o percurso e-mail → servidor → cliente, a relação webmail/HTTPS/SMTP nem o comportamento observado ao ler, mover e excluir mensagens no IMAP versus POP3. Novo **gate didático aplicável a todas as matérias**: toda sigla ou nome técnico cobrado precisa ser expandido, definido em linguagem inicial, ligado a pelo menos um problema/uso concreto e contrastado com instituto próximo. Para protocolos, identificar ator, origem, destino, fluxo e consequência visível; em regimentos, autoridade, fase, legitimidade, condição e efeito; para teorias, contexto, operação e como julgar assertiva. Não basta tabela de definições seguida de questões. Corrigir lacuna material da apostila **durante o estudo** sem alterar sua cobertura nem marcar estudo concluído. A013 recebeu três páginas integradas de reparo didático antes de capítulo 7, preservadas as 23 originais e suas questões, com novas inéditas AE1–AE4 (distintas de I1–I7). PDF novo canônico: https://drive.google.com/file/d/1y7iw_BZNsTnaIRQfPaR7wh50YPNfTe4J/view .
 
-**Gate didático reforçado A013+ (17/10/2026):** os erros oficiais da A012 (O1/O3/O4/O6/O9) e dúvidas I5/I6 evidenciaram teoria superficial e insuficiente para resolver questões. **Antes de publicar**, testar cada questão oficial selecionada contra a teoria efetivamente entregue: caso concreto, termos, mecanismo, autoridade, fase, condição, prazo/quórum, exceção, efeito e recorte literal da fonte. Se o candidato não conseguir deduzir a decisão com o que a apostila ensinou, aprofundar ou substituir a questão. Comentário deve repetir assertiva e isolar a palavra/fase/competência decisiva. Não imputar ao aluno lacuna criada pelo material, nem alongar por volume; prioridade é conversão em pontos. Aplicação prospectiva, sem reemitir A012 concluída por estilo.
+**Gate didático reforçado A013+ (17/10/2026):** os erros oficiais da A012 (O1/O3/O4/O6/O9) e dúvidas I5/I6 evidenciaram teoria superficial e insuficiente para resolver questões. **Antes de publicar**, testar cada questão oficial selecionada contra a teoria efetivamente entregue: caso concreto, termos, mecanismo, autoridade, fase, condição, prazo/quórum, exceção, efeito e recorte literal da fonte. Se o candidato não conseguir deduzir a decisão com o que a apostila ensinou, aprofundar e cobrar o ponto. Substituição só com razão independente da lacuna, preservando a cobertura. Comentário deve repetir assertiva e isolar a palavra/fase/competência decisiva. Não imputar ao aluno lacuna criada pelo material, nem alongar por volume; prioridade é conversão em pontos. Aplicação prospectiva, sem reemitir A012 concluída por estilo.
 
 ### 5.0 Gate antirrepetição nas apostilas — 25/10/2026
 
