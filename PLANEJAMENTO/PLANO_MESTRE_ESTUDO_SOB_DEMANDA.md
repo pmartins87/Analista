@@ -43,7 +43,7 @@ Sessões de RICD, RCCN, iniciativa, papel do Legislativo e conclusão do materia
 **Controle didático:** pendência A017. **Prática:** questões C/E no filtro do Gran e correção comentada.
 
 ### B03 · Administrativo — parecer, agentes públicos, cargo, emprego, função e requisição
-**Status:** EM CURSO (ADM 2.2 concluído 12/12; 3.1–3.3 pendentes) · **Itens:** ADM 2.2, 3.1, 3.2, 3.3.
+**Status:** EM CURSO (ADM 2.2 e 3.1 concluídos 12/12; 3.2–3.3 pendentes) · **Itens:** ADM 2.2, 3.1, 3.2, 3.3.
 **Conteúdo literal e referência à verticalização:** 2.2: Parecer: responsabilidade do emissor do parecer. [linha 30] · 3.1: Disposições constitucionais aplicáveis. [linha 32] · 3.2: Cargo, emprego e função pública. [linha 33] · 3.3: Requisição. [linha 34].
 **Fonte de ensino:** A017 canônica; Gran Agentes Públicos; norma oficial.
 **Controle didático:** ainda não concluir ADM 3: falta 3.4. **Prática:** questões C/E no filtro do Gran e correção comentada.
