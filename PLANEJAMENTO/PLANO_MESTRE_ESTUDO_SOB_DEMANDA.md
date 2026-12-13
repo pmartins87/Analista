@@ -201,7 +201,8 @@ P3 depois de CPOL e processo; exercícios oficiais por tema e reparo de PAD.
 **Controle didático:** separar notícia de conceito cobrado. **Prática:** questões C/E no filtro do Gran e correção comentada.
 
 ### B27 · Administrativo — regime Lei 8.112/1990 e fechamento de agentes públicos
-**Status:** PENDENTE · **Itens:** ADM 3.4, 3.
+**Status:** PARCIAL (13/12/2026) · **Itens:** ADM 3.4, 3.
+Bloco 1 no chat: provimento, posse, exercício, estágio e vacância, 8/9 relatados, 7 líquidos. Complemento do item 43 (licenças e suspensão), sem pontuação. Retomar em revisão mista com itens novos. Próximo: remoção, redistribuição, substituição, vencimento, remuneração e vantagens. Restante da lei pendente. Ver ESTADO_ESTUDO e Constituição 1.31.
 **Conteúdo literal e referência à verticalização:** 3.4: Regime jurídico dos servidores públicos federais (Lei 8.112/1990 e suas alterações). [linha 35] · 3: Agentes públicos. [linha 31].
 **Fonte de ensino:** Lei 8.112 oficial; Gran agentes públicos e regime jurídico.
 **Controle didático:** parental 3 apenas após subitens 3.1–3.4. **Prática:** questões C/E no filtro do Gran e correção comentada.
