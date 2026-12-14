@@ -1,14 +1,15 @@
 # CONSTITUIÇÃO DO PROJETO — ANALISTA REGISTRO E REDAÇÃO
 
-Versão: 1.31  
-Data: 13/12/2026  
+Versão: 1.32  
+Data: 14/12/2026  
 Status: **NORMA MÁXIMA DO PROJETO**
 
 ## Revisão por questões — decisão de 13/12/2026
 Aplica-se desde ADM 3.4 e prevalece sobre permissões anteriores de substituir uma questão por insuficiência da aula. Em cada retomada ler também as decisões e pendências do estado e do plano mestre. Registrar estudo, decisões, lacunas, dúvidas e erros no GitHub e nos controles, sem presumir execução.
 - Seleção por aderência e vigência. Câmara recente → Legislativo Cebraspe 2024–2026 → demais cargos superiores Cebraspe 2024–2026 → 2020–2023 → anteriores a 2020 só para lacuna relevante documentada → inéditas para lacunas remanescentes. Registrar busca e motivo das exceções. Mesmo órgão não basta.
 - Ler o conjunto temático completo, inclusive itens vizinhos e casos compartilhados. Confrontar com o edital e a aula. Se questão válida e pertinente expõe lacuna, complementar teoria e incluir a questão. Nunca filtrar pelo que acabou de ser explicado. Se inviável usar o original, justificar e preservar o conteúdo com outra questão. Registrar destino de pendências sem ampliar o edital.
-- Chat: painel interativo na conversa, C/E/em branco e dúvida independente por item, correção comentada e resumo copiável. Oficiais no caderno original vinculado com página, cargo, ano e número, marcação no chat. Inéditas integrais. Preservar regras específicas de PDF/APKG.
+- Chat: painel interativo na conversa, C/E/em branco e dúvida independente por item. Dois passos obrigatoriamente separados: (1) Corrigir revela localmente, sem enviar mensagem, o acerto (verde), erro (vermelho), branco, gabarito e explicação imediatamente sob cada questão, além da pontuação; (2) após correção, oferecer Enviar respostas opcional, com dúvidas/comentários livres e resumo copiável. Nunca acionar envio ao corrigir. Oficiais no caderno original vinculado com página, cargo, ano e número, marcação no chat. Inéditas integrais. Preservar regras específicas de PDF/APKG.
+- Gate de cobertura: todo item vizinho aderente deve ser ensinado e cobrado; se pertencer a bloco futuro, explicitar ao candidato número, tema e destino, registrar pendência e retomá-la antes do fechamento. Item de tema já abordado ou lacuna transversal relevante: complementar e cobrar agora. Não descartar silenciosamente.
 - Distinguir fixação imediata de retenção. Nas revisões já previstas, combinar temas anteriores com itens distintos, sem antecipar teses. Registrar resultados separados. Item já comentado não entra como acerto independente. Sem alteração no Mapa 106.
 
 Este arquivo contém as diretrizes permanentes do projeto de preparação para o concurso da Câmara dos Deputados — Analista Legislativo — Especialidade Registro e Redação.
