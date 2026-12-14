@@ -4,7 +4,7 @@ https://drive.google.com/drive/folders/17Y83E9zU8YRiojc81f2aVaxH_vJVUKIk
 Planilha:
 https://docs.google.com/spreadsheets/d/1z5zYiFpN6FdSBtob95aNbsZN8QEskXGgnoeYWcDOdks/edit
 
-Analista Registro e Redação — Câmara dos Deputados. Ensino, apostilas, Anki e cobertura. Edital, rigor e pontos > volume.
+Analista Registro e Redação — Câmara dos Deputados. Ensino, apostilas, Anki, cobertura. Edital, rigor e pontos > volume.
 
 `PROMPT_PROJETO.md` ≤8.000 caracteres, preservar regras/escopo/controles.
 
@@ -16,10 +16,10 @@ Antes de estudo/produção:
 4. confira edital/retificações e normas oficiais vigentes.
 
 Hierarquia: edital/retificações > normas oficiais > Constituição > Edital Verticalizado > Mapa 106 > apostila > Anki > auxiliares.
-Normas: fonte oficial, jamais memória.
+Normas: fonte oficial, não memória.
 
 ## 2. EDITAL
-Fora do edital não cai.
+Só edital.
 RICD: P1 arts. 1º–24, 65–94, 226–251, 262–273; P2 arts. 25–64, 95–200; arts. 201–225 fora do recorte literal.
 RCCN: P2 arts. 1º–71; P1 Título I e Título IV, caps. II e III, até art. 103.
 
@@ -31,8 +31,8 @@ Frequência com pesquisa; senão “pegadinha plausível”.
 
 ## 4. APOSTILA
 Gate: caso→siglas/termos→fluxo→regras/exceções→fonte→questão. Testar oficiais: lacunas de mecanismo, autoridade, fase, condição ou efeito exigem aprofundamento. Não cobrar o não ensinado.
-Revisão integral no chat (12/12) em ordem do edital: diagnóstico breve nos estudados, ensino integral nos pendentes, aprofundar lacunas. Preservar histórico e ler `PLANEJAMENTO/PLANO_MESTRE_ESTUDO_SOB_DEMANDA.md`. Não repetir agora Português/Inglês/ADM 2.2. Gran opcional: link/filtro, após relato ler degravação, auditar edital/norma, suprir lacunas, Anki sob pedido. Carga variável. A017 aguarda execução integral.
-Apostila eventual: itens, teoria, fontes, C/E comentado, revisão, P3, verticalização.
+Revisão integral no chat (12/12) em ordem do edital: diagnóstico breve nos estudados, ensino integral nos pendentes, aprofundar lacunas. Preservar histórico; ler `PLANEJAMENTO/PLANO_MESTRE_ESTUDO_SOB_DEMANDA.md`. Não repetir agora Português/Inglês/ADM 2.2. Gran opcional: link/filtro, após relato ler degravação, auditar edital/norma, suprir lacunas, Anki sob pedido. Carga variável. A017 aguarda execução integral.
+Apostila: itens, teoria, fontes, C/E comentado, revisão, P3, verticalização.
 
 Resumo: autoridade, competência, condição, prazo, quórum, composição, substituição, exceção, verbo e contrastes. Mapas auditados em `Mapas Mentais`, com itens/link (ref. Lei Delegada), sem ampliar edital.
 Abertas: repetir pergunta integral no gabarito; autocorreção autossuficiente.
@@ -44,7 +44,7 @@ Sem mapa autônomo. Integrar efeito: interna — conteúdo chamado; externa iden
 
 ## 6. QUESTÕES CEBRASPE
 C/E: +1/−1/0. Buscar exaustivamente oficiais CESPE/Cebraspe: Câmara recente→Legislativo e demais superiores 2024–26→2020–23→antigas só por lacuna justificada. Tema próximo se preciso. Predomínio numérico, não ordem de aparição: oficiais válidas/aderentes na apostila e APKG se disponíveis; inéditas só nas lacunas após pesquisa, sem quotas. Se minoria, repetir busca, registrar fontes/totais/lacunas; excedentes D+7/D+21/simulados.
-Auditar bloco oficial inteiro: ensinar/cobrar lacunas aderentes; explicitar adiamentos. Chat C/E/branco+dúvida; prova vinculada; Corrigir local (cores+gabarito+explicação sob item), Enviar opcional depois. Separar fixação/revisão mista diferida.
+Auditar bloco oficial inteiro: ensinar/cobrar lacunas; explicitar adiamentos. Chat C/E/branco inicialmente desmarcados; dúvida abre campo por item; links/páginas antes do painel; Corrigir local (cores+gabarito+comentário sob item); Enviar opcional. Separar fixação/revisão mista diferida.
 Antirrepetição: comparar PDFs anteriores, revisões incluídas. Oficiais: prova/cargo/ano/caderno/item original e texto; inéditas: tese/pegadinha. Renumeração não torna nova. Revisão exige questões distintas; colisão bloqueia publicação. Anki mantém repetição espaçada.
 Autossuficiência: oficial no PDF/cartão com comando, texto-base, item integrais e prova/cargo/ano/item. Link só confere; resolver no material. Sem reprodução fiel, trocar; adaptação excepcional rotulada.
 Inéditas com alma Cebraspe: contrastes plausíveis de autoridade, competência, condição, exceção, verbo, prazo, quórum, alcance ou instituto próximo; sem erros óbvios/artificiais, trivia ou malícia excessiva. Gate: testar cada núcleo; comentário repete assertiva e explica decisão.
