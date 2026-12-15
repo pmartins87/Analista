@@ -1,3 +1,7 @@
+## 15/12/2026 — Macetes visuais • segunda edição
+
+[PDF visual](https://drive.google.com/file/d/1QYKckBU8ba7viMljJfq_peb2W1m8oZAQ/view?usp=drivesdk) • [91 PNG em 17 pastas](https://drive.google.com/file/d/1lFwUCHtuBfHboDexksKhe9LNJwL-FyYn/view?usp=drivesdk). Atualiza MACETES-01 na aba Mapas Mentais. Usar esta edição na revisão visual. A edição anterior fica para histórico. A pedido do candidato, cada desenho deve transmitir a regra com grupos contáveis, papéis distintos, prazos, setas e efeitos destacados. Evitar parágrafos em blocos coloridos. Explicações e fontes ficam em Detalhes. Sem alteração de cobertura ou estudo.
+
 ## 15/12/2026 — Macetes estratégicos de revisão
 
 [PDF navegável](https://drive.google.com/file/d/1QyrpK8dFBYjTngLI34q6Wuw7QGdC8kgz/view?usp=drivesdk) • [91 imagens em 17 pastas](https://drive.google.com/file/d/1uMaHJ7FRlF1QHmPZyYKeSPbgKxCkDvP0/view?usp=drivesdk) • Mapas Mentais, registro MACETES-01. Fichas 01–26 RICD, 27–35 RCCN, 36–48 Constituição, 49–70 servidores e administração, 71–74 LC 95, 75–91 demais disciplinas. Índice por assunto e referência aos 21 materiais anteriores. Conferir na ficha 17 as duas vias do art. 92 do RICD e na 59 a ADI 7.156 sobre o art. 3º, § 1º, da Lei 8.429. Seleção didática com amostra Cebraspe Câmara e FUB, sem ranqueamento estatístico. Material auxiliar, sem avanço de cobertura, estudo ou revisão presumidos.
