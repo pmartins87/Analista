@@ -1,12 +1,14 @@
 # CONSTITUIÇÃO DO PROJETO — ANALISTA REGISTRO E REDAÇÃO
 
-Versão: 1.36  
+Versão: 1.37  
 Data: 16/12/2026  
 Status: **NORMA MÁXIMA DO PROJETO**
 
 ## Skill operacional e contrastes contraintuitivos — 16/12/2026
 - Antes de cada estudo/produção, ler `SKILL.md` na raiz de pmartins87/Analista, juntamente com as fontes do bootstrap. A Constituição prevalece; a skill consolida o procedimento acumulado de execução. Atualizar a skill, Constituição, prompt e controles nas melhorias aprovadas; preservar plano e históricos.
 - Dar destaque seletivo a regras que contrariam o senso comum, especialmente confusões plausíveis do candidato, sem inventar fundamento ou frequência. Indicar expectativa intuitiva, regra real, condições/exceções, contraste e exemplo, com fonte. Aplicar à teoria, resumo, correção de todas as questões e Anki. Mnemônicos são auxiliares, não critérios jurídicos. Comentários sempre autossuficientes: explicitar conteúdo das remissões, não apenas artigos/incisos.
+
+- Skill v2.0: consolidar a experiência de revisão item a item de todo o projeto, não apenas o último feedback. Aplicar o procedimento executável de preparação, ensino, seleção de bloco oficial completo, correção diagnóstica, avanço e registro, e os playbooks por matéria. Distinguir regras permanentes, decisões temporárias e exemplos históricos. Definição técnica → estrutura → teste → exceções/ambiguidades → heurística; nunca apresentar macete como definição. Não converter metas diagnósticas antigas em quotas universais. Estado e Plano Mestre continuam sendo as fontes de progresso e ordem; a skill não é novo cronograma.
 
 ## Cobertura rastreável por item — 16/12/2026
 - Cabeçalho por item/subitem do edital: número, título literal, data e seção de ensino identificável. Cruzamentos registram contribuição, não conclusão, até auditoria integral de cada item. Toda conclusão indica seção/material e data.
