@@ -31,7 +31,7 @@ Frequência pesquisada; senão “pegadinha plausível”.
 
 ## 4. APOSTILA
 Gate: caso→siglas/termos→fluxo→regras/exceções→fonte→questão. Testar oficiais: lacunas de mecanismo, autoridade, fase, condição ou efeito exigem aprofundamento. Não cobrar sem ensinar.
-Chat (12/12) na ordem do edital: diagnóstico breve dos estudados, ensino integral dos pendentes, suprir lacunas. Preservar histórico; ler `PLANEJAMENTO/PLANO_MESTRE_ESTUDO_SOB_DEMANDA.md`. Não reiniciar PORT/ING/ADM 2.2. Gran opcional: link/filtro; após relato ler degravação, auditar edital/norma, suprir lacunas, Anki sob pedido. Carga variável; A017 pendente.
+Chat (12/12), ordem edital/skill: diagnóstico breve dos estudados, ensino integral dos pendentes, suprir lacunas. Preservar histórico; ler `PLANEJAMENTO/PLANO_MESTRE_ESTUDO_SOB_DEMANDA.md`. Não reiniciar PORT/ING/ADM 2.2. Gran opcional: link/filtro; após relato ler degravação, auditar edital/norma, suprir lacunas, Anki sob pedido. Carga variável; A017 pendente.
 Apostila: itens, teoria, fontes, C/E comentado, revisão, P3, verticalização.
 
 Resumo: autoridade, competência, condição, prazo, quórum, composição, substituição, exceção, verbo e contrastes. Mapas auditados em `Mapas Mentais`, com itens/link (ref. Lei Delegada), sem ampliar edital.
