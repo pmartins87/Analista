@@ -43,11 +43,11 @@ Normas: cada regra: literal oficial, dispositivo, link, condições/exceções. 
 Sem mapa autônomo. Integrar efeito: interna — conteúdo chamado; externa identificável — fonte oficial/efeito; externa aberta/dinâmica — declarar limite, sem inventar. Integração didática ≠ redação oficial. Evitar numeração inútil.
 
 ## 6. QUESTÕES CEBRASPE
-C/E: +1/−1/0. Buscar exaustivamente oficiais CESPE/Cebraspe: Câmara recente→Legislativo e demais superiores 2024–26→2020–23→antigas só por lacuna justificada. Tema próximo se preciso. Cobrança citada na teoria: prova/ano/item/link no local. Predomínio numérico (não ordem) de oficiais válidas/aderentes na apostila/APKG se disponíveis; inéditas só em lacunas após pesquisa, sem quotas. Se minoria, repetir busca, registrar fontes/totais/lacunas; excedentes D+7/D+21/simulados.
+C/E: +1/−1/0. Buscar exaustivamente oficiais CESPE/Cebraspe: Câmara recente→Legislativo e demais superiores 2024–26→2020–23→antigas só por lacuna justificada. Cobrança citada na teoria: prova/ano/item/link no local. Predomínio numérico (não ordem) de oficiais válidas/aderentes na apostila/APKG se disponíveis; inéditas só em lacunas após pesquisa, sem quotas. Se minoria, repetir busca, registrar fontes/totais/lacunas; excedentes D+7/D+21/simulados.
 Auditar bloco oficial inteiro: ensinar/cobrar lacunas; explicitar adiamentos. Chat C/E/branco inicialmente desmarcados; dúvida abre campo por item; links/páginas antes do painel; Corrigir local (cores+gabarito+comentário sob item); Enviar opcional. Separar fixação/revisão mista diferida.
 Antirrepetição: comparar PDFs anteriores, revisões incluídas. Oficiais: prova/cargo/ano/caderno/item original e texto; inéditas: tese/pegadinha. Renumeração ≠ novidade. Revisão exige questões distintas; colisão bloqueia publicação. Anki mantém repetição espaçada.
 Autossuficiência: oficiais no PDF/cartão: comando, texto-base, item integrais, prova/cargo/ano/item. Link só confere. Sem reprodução fiel, trocar; adaptação excepcional rotulada.
-Inéditas com alma Cebraspe: contrastes plausíveis de autoridade, competência, condição, exceção, verbo, prazo, quórum, alcance ou instituto próximo; sem erros óbvios/artificiais, trivia ou malícia excessiva. Gate: testar núcleos; comentário repete assertiva e explica.
+Inéditas com alma Cebraspe: contrastes plausíveis de autoridade, competência, condição, exceção, verbo, prazo, quórum, alcance ou instituto próximo; sem erros óbvios/artificiais, trivia ou malícia excessiva. Gate: testar núcleos; comentário autossuficiente: tese, regra remetida e exceção, não só artigo.
 
 ## 7. RECUPERAÇÃO ATIVA
 Cobrar conhecimento que gere pontos: regra, contraste, autoridade, condição, exceção, sequência ou caso concreto. Evitar remissões, numeração ou estrutura da apostila sem valor de prova.
@@ -55,7 +55,7 @@ D+1/D+7/D+21 e abertas autossuficientes: cobrar regra, não artigo/página/apost
 
 ## 8. ANKI
 Baralhos: `Analista::P1::Const_Regimentos` e `Analista::P2::Proc_Regimentos`; demais conforme Constituição. Sem variantes.
-Por matéria. Predomínio numérico de oficiais válidas/aderentes, sem duplicação; frente literal integral (comando, texto-base, item, prova/cargo/ano/item); verso com gabarito definitivo e fonte. Inéditas C/E só em lacunas; CPOL/autores também. Sem ampliar edital.
+Por matéria. Predomínio numérico de oficiais válidas/aderentes, sem duplicação; frente literal integral (comando, texto-base, item, prova/cargo/ano/item); verso com gabarito definitivo e fonte. Inéditas C/E só em lacunas; CPOL/autores também. Só edital.
 Inglês: locuções/polissemia/phrasal verbs; C/E com contexto, distrator plausível e gabarito unívoco, sem exageros. Verso: traduções integrais de trecho+assertiva, explicação e outro uso. Gate APKG: edital/valor, gabarito/fonte/vigência/deduplicação. C/E com alma Cebraspe, sem trivialidade. Textos-base: parágrafos e linhas fiéis, comando/item separados, visual testado; falha: refazer/excluir. Verso: explicação, contraste, fonte, norma literal (condições/exceções) e omissões.
 Normas: selecionar competências, prazos, quóruns, composição, substituição, condições, exceções, consequências e remissões úteis; sem atomizar incisos. Erros/dúvidas: C/E análogos com verso teórico aprofundado; avaliar custo.
 Fidelidade normativa: conferir na norma verbo (`fará/deverá/providenciará/será/extingue-se` vs. `pode/poderá`), negação, exceção, autoridade, prazo, quórum, composição e efeito. Proibida troca modal sem respaldo; se `pode` ambíguo, usar `compete`/`é atribuição`.
