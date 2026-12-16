@@ -1,8 +1,14 @@
 # CONSTITUIÇÃO DO PROJETO — ANALISTA REGISTRO E REDAÇÃO
 
-Versão: 1.33  
-Data: 14/12/2026  
+Versão: 1.34  
+Data: 16/12/2026  
 Status: **NORMA MÁXIMA DO PROJETO**
+
+## Cobertura rastreável por item — 16/12/2026
+- Cabeçalho por item/subitem do edital: número, título literal, data e seção de ensino identificável. Cruzamentos registram contribuição, não conclusão, até auditoria integral de cada item. Toda conclusão indica seção/material e data.
+- Cobrança específica mencionada na teoria: prova/cargo/ano, número original e link à página no próprio trecho. Não antecipar gabarito de item reservado.
+- 'Demais hipóteses legais': identificar hipóteses, fonte e prioridade; adiamento exige registro do conteúdo residual, sem afirmar que não cai.
+- Problema de rolagem: preservar bateria em curso; não prometer controle do cliente. Testar links simples e lotes menores prospectivamente, sem sacrificar requisitos do painel.
 
 ## Revisão por questões — decisão de 13/12/2026
 Aplica-se desde ADM 3.4 e prevalece sobre permissões anteriores de substituir uma questão por insuficiência da aula. Em cada retomada ler também as decisões e pendências do estado e do plano mestre. Registrar estudo, decisões, lacunas, dúvidas e erros no GitHub e nos controles, sem presumir execução.
