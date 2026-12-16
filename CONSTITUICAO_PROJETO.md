@@ -1,6 +1,6 @@
 # CONSTITUIÇÃO DO PROJETO — ANALISTA REGISTRO E REDAÇÃO
 
-Versão: 1.34  
+Versão: 1.35  
 Data: 16/12/2026  
 Status: **NORMA MÁXIMA DO PROJETO**
 
@@ -9,6 +9,8 @@ Status: **NORMA MÁXIMA DO PROJETO**
 - Cobrança específica mencionada na teoria: prova/cargo/ano, número original e link à página no próprio trecho. Não antecipar gabarito de item reservado.
 - 'Demais hipóteses legais': identificar hipóteses, fonte e prioridade; adiamento exige registro do conteúdo residual, sem afirmar que não cai.
 - Problema de rolagem: preservar bateria em curso; não prometer controle do cliente. Testar links simples e lotes menores prospectivamente, sem sacrificar requisitos do painel.
+
+- Comentário de todo item (oficial ou inédito) deve explicitar a tese julgada, o conteúdo da regra, condições/exceções decisivas e contraste necessário. Nunca deixar ao candidato a tarefa de consultar inciso ou artigo para compreender o gabarito. Referência e link servem à conferência, não substituem a explicação. Regra aplicável também ao painel do chat e APKG.
 
 ## Revisão por questões — decisão de 13/12/2026
 Aplica-se desde ADM 3.4 e prevalece sobre permissões anteriores de substituir uma questão por insuficiência da aula. Em cada retomada ler também as decisões e pendências do estado e do plano mestre. Registrar estudo, decisões, lacunas, dúvidas e erros no GitHub e nos controles, sem presumir execução.
