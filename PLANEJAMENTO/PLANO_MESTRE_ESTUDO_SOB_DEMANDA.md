@@ -214,7 +214,7 @@ Bloco 1 no chat: provimento, posse, exercício, estágio e vacância, 8/9 relata
 **Controle didático:** três itens autônomos, sem curso paralelo. **Prática:** questões C/E no filtro do Gran e correção comentada.
 
 ### B29 · Administrativo — fontes, ilícitos e procedimentos disciplinares
-**Status:** PARCIAL — ADM4.1 primeira passagem concluída: aula 16/12, confirmação 18/12 (8/8, 8 líquidos; adicionais DEPEN 25–27,29–30 5/5, 27 apoio não autônomo). Dúvidas em suspensão, rito sumário, abuso de autoridade e valimento corrigidas. Próximo ADM4.2; ADM4.3 pendente. Não repetir itens resolvidos. · **Itens:** ADM 4.1, 4.2, 4.3.
+**Status:** PARCIAL — ADM4.1 primeira passagem concluída: aula 16/12, confirmação 18/12 (8/8, 8 líquidos; adicionais DEPEN 25–27,29–30 5/5, 27 apoio não autônomo). Dúvidas em suspensão, rito sumário, abuso de autoridade e valimento corrigidas. ADM4.2 aula emitida no chat em 18/12, aguardando resolução e confirmação. ADM4.3 pendente. Não repetir itens resolvidos. · **Itens:** ADM 4.1, 4.2, 4.3.
 **Conteúdo literal e referência à verticalização:** 4.1: Fontes e princípios. [linha 37] · 4.2: Ilícito de direito administrativo disciplinar. [linha 38] · 4.3: Procedimentos disciplinares da administração pública. [linha 39].
 **Fonte de ensino:** Gran Disciplinar + Lei 8.112: PAD, sindicância, competências, garantias.
 **Controle didático:** ensino dirigido é obrigatório se vídeo superficial. **Prática:** questões C/E no filtro do Gran e correção comentada.
