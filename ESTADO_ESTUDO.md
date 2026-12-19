@@ -1,3 +1,11 @@
+## 19/12/2026 — ADM4.3 bloco 1 corrigido
+
+19/12/2026 — ADM4.3 bloco 1 corrigido: seis novos itens 6/6 (6 líquidos), DEPEN CFP 2024 16 E,21 E; ANM 2025 cargo 19 93 E,97 C; inéditas 5 E,6 E. Adicional DEPEN22 C (já abordada em ADM4.1; contabilizar como revisão, não inédita). Única dúvida relatada bloco 1: inédita 6, afastamento preventivo. Acerto pelo fundamento correto: art.147 Lei8112 admite até 60+60, remunerado, ao fim cessa mesmo PAD inconcluso; não há nova prorrogação administrativa nem continuidade automática judicial, medida judicial distinta exige base legal própria; art.20 §§1º–2º Lei8429 afastamento judicial 90+90 motivado e remunerado é exemplo de instituto distinto, reservar ADM7. Q16 distinção sindicância investigativa vs acusatória/contraditória; Q21 interrupção, não suspensão, Súmula 635 STJ; Q22 Súmula 611 motivação/amparo investigação ou sindicância; Q93 AIA; Q97 PAD admite advertência e expulsivas; Q5 suspensão exatamente 30 dias admite sindicância acusatória. Gabaritos definitivos reconferidos; usuário prefere painel C/E/branco e dúvida independente (na sessão Astra médio painel não disponível; recomenda-se Sol Alto, sem afirmar suporte universal por versão). Próximo bloco comissão, fases, instrução, defesa, julgamento, nulidades e revisão, manter 4.3 aberta e 4.2 nota completa não confirmada. Sem APKG.
+
+Fontes: https://cdn.cebraspe.org.br/concursos/depen_20/arquivos/GAB_DEFINITIVO_016_DEPEN20CF2_001_01.PDF ; https://cdn.cebraspe.org.br/concursos/ANM_24/arquivos/Gab_Definitivo_038_ANM_019_01.PDF ; https://www2.camara.leg.br/legin/fed/lei/1990/lei-8112-11-dezembro-1990-322161-normaatualizada-pl.html ; https://www.planalto.gov.br/ccivil_03/leis/l8429compilada.htm .
+
+---
+
 ## 19/12/2026 — ADM4.3 em estudo
 
 19/12/2026 — ADM4.2: resolução relatada, PF 2025 24 C,25 E,26 E,27 E (4/4 incluindo 2 extras ADM7, Q27 fundamento errado, demais seis sem dúvida mas nota não confirmada). ADM4.3 iniciado no chat, bloco 1 escolha de procedimento, sindicâncias, PAD ordinário/sumário, cautelar e prescrição. DEPEN CFP 2024 16/21 e ANM 2025 cargo19 93/97 para resolução nos cadernos originais. Sem presumir respostas. Próximo: comissão, instrução, defesa, julgamento, nulidades e revisão.
