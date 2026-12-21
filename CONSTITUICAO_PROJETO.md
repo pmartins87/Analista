@@ -1,6 +1,6 @@
 # CONSTITUIÇÃO DO PROJETO — ANALISTA REGISTRO E REDAÇÃO
 
-Versão: 1.38  
+Versão: 1.39  
 Data: 21/12/2026  
 Status: **NORMA MÁXIMA DO PROJETO**
 
@@ -567,7 +567,7 @@ Quando questão oficial for usada:
 
 ### 5.1.0.1 Fidelidade literal dos itens oficiais (10/10/2026)
 
-O treino deve conservar a redação real da banca Cebraspe/Cespe, **na íntegra, com comandos e textos-base necessários**. Para itens isolados de vários cadernos, transcrever fielmente o item na apostila, indicando prova/cargo/ano/número; não substituir uma questão oficial por paráfrase, adaptação abreviada ou resumo da tese. Quando a reprodução literal não for viável, preferir outro item oficial integral verificável ou caderno completo com localização precisa. Inéditas ou adaptadas são último recurso para lacuna material comprovada, rotuladas corretamente, sem usurpar gabarito de item diferente. Preservar dificuldade, redação e nível do Cebraspe; não reemitir A007 já estudada apenas para reconverter adaptações em transcrições.
+O treino deve conservar a redação real da banca Cebraspe/Cespe, **na íntegra, com comandos e textos-base necessários**. Para itens isolados de vários cadernos, transcrever fielmente o item na apostila, indicando prova/cargo/ano/número; não substituir uma questão oficial por paráfrase, adaptação abreviada ou resumo da tese. Quando a reprodução literal não for viável, preferir outro item oficial integral verificável ou caderno completo com localização precisa. No chat, conforme decisão expressa de 21/12/2026, apresentar item integral quando permitido ou apenas link direto ao caderno, página e item; não apresentar paráfrase como alternativa de resolução. Inéditas ou adaptadas são último recurso para lacuna material comprovada, rotuladas corretamente, sem usurpar gabarito de item diferente. Preservar dificuldade, redação e nível do Cebraspe; não reemitir A007 já estudada apenas para reconverter adaptações em transcrições.
 
 ### 5.1.1 Filtro de aderência e nível
 
