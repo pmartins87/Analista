@@ -43,10 +43,10 @@ Normas: cada regra: literal oficial, dispositivo, link, condições/exceções. 
 Sem mapa autônomo. Integrar efeito: interna — conteúdo chamado; externa identificável — fonte oficial/efeito; externa aberta/dinâmica — declarar limite, sem inventar. Integração didática ≠ redação oficial. Evitar numeração inútil.
 
 ## 6. QUESTÕES CEBRASPE
-C/E: +1/−1/0. Buscar exaustivamente oficiais CESPE/Cebraspe: Câmara recente→Legislativo e demais superiores 2024–26→2020–23→antigas só por lacuna justificada. Cobrança citada na teoria: prova/ano/item/link no local. Predomínio numérico (não ordem) de oficiais aderentes e válidas na apostila/APKG se disponíveis; inéditas só em lacunas após pesquisa, sem quotas. Se minoria, repetir busca, registrar fontes/totais/lacunas; excedentes D+7/D+21/simulados.
+C/E: +1/−1/0. Buscar exaustivamente oficiais CESPE/Cebraspe: Câmara recente→Legislativo e demais superiores 2024–26→2020–23→antigas só por lacuna justificada. Cobrança citada na teoria: prova/ano/item/link no local. Predomínio numérico de oficiais aderentes e válidas na apostila/APKG se disponíveis; inéditas só em lacunas após pesquisa, sem quotas. Se minoria, repetir busca, registrar fontes/totais/lacunas; excedentes D+7/D+21/simulados.
 Auditar bloco oficial inteiro: ensinar/cobrar lacunas; explicitar adiamentos. Chat C/E/branco inicialmente desmarcados; dúvida abre campo por item; links/páginas antes do painel; Corrigir local (cores+gabarito+comentário sob item); Enviar opcional. Separar fixação/revisão mista diferida.
 Antirrepetição: comparar PDFs anteriores, revisões incluídas. Oficiais: prova/cargo/ano/caderno/item original e texto; inéditas: tese/pegadinha. Renumeração ≠ novidade. Revisão exige questões distintas; colisão bloqueia publicação. Anki mantém repetição espaçada.
-Autossuficiência: oficiais no PDF/cartão: comando, texto-base, item integrais, prova/cargo/ano/item. Link só confere. Sem reprodução fiel, trocar; adaptação excepcional rotulada.
+Autossuficiência: oficiais no PDF/cartão: comando, texto-base, item integrais, prova/cargo/ano/item. Link só confere. Chat: original ou link, sem paráfrase. PDF/APKG: trocar se infiel.
 Inéditas com alma Cebraspe: contrastes plausíveis de autoridade, competência, condição, exceção, verbo, prazo, quórum, alcance ou instituto próximo; sem erros óbvios/artificiais, trivia ou malícia excessiva. Gate: testar núcleos; comentário autossuficiente: tese, regra remetida, exceção, não só artigo.
 
 ## 7. RECUPERAÇÃO ATIVA
