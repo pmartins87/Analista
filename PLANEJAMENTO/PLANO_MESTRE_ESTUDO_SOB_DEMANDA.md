@@ -1,5 +1,7 @@
 # PLANO MESTRE OPERACIONAL — GRAN + EDITAL — CARGO 11
 
+**Checkpoint 21/12/2026:** ADM4.4 e 5/5.1/5.2 primeira passagem relatada; lacunas de OCFS/delegação, disciplinar e revisão hierárquica ficam para revisão, sem reteste bloqueante. Próximo ADM6, depois 7 e demais blocos de 21/12; manter auditoria residual de 3.4/4.2 na reserva. Link do plano registrado na aba Materiais linha20. Controle canônico de conclusão na verticalização, sem antecipar revisão. Chat: item oficial integral ou link caderno/página/item, sem paráfrases.
+
 **Criado:** 02/11/2026. **Fonte de verdade da ORDEM de estudos**, consultada antes de responder «o que devo estudar?». **Não é tarefa do candidato ler este documento.** Revisar e atualizar aqui no GitHub sempre que o candidato relatar conclusão/estudo parcial, o edital for retificado ou a grade Gran mudar. O controle de conclusão por item permanece EXCLUSIVAMENTE em `Edital Verticalizado` na planilha canônica.
 
 **Prova:** 17/01/2027. **Objetivo:** primeira passagem idealmente até 30/11/2026, se houver execução suficiente; não sacrificar estudo, nem inferir média de horas. Sem datas fixas, sem dívidas por dias sem estudo. À pergunta diária, indicar apenas o primeiro bloco ainda pendente ou sua parte residual, com links verdadeiros da grade atualizada + filtro de questões por aula; se sobrar tempo, oferecer o próximo bloco. Acelerar vídeo em 2,5–3× quando inteligível, ou usar PDF, resumo e degravação da aula; questões imediatamente depois. A aula não substitui a fonte oficial no recorte normativo.
