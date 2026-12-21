@@ -19,6 +19,53 @@
 **Como responder ao candidato:** máximo de 4–6 linhas de tarefas, com item do edital, aula(s) e link(s), opção leitura/PDF/degravação, questões do Gran e indicação de revisão/P3 quando aplicável. NÃO enviar o plano inteiro, matriz, apostila ou relatórios sem pedido. **A consulta ao plano mestre em TODO estudo é obrigatória**, e após estudo confirmado devem-se revisar o plano e o estado, atualizando planilha de cobertura somente se integral. 
 
 
+## Cronograma de reta final — decisão expressa de 21/12/2026 (vigente até a prova)
+
+**Meta vinculante de planejamento, não declaração de execução:** primeira passagem por todos os itens do edital até 27/12/2026; 28/12–16/01 exclusivamente revisão, simulados, P3 e logística, salvo resíduo real explicitamente identificado por auditoria. Prova 17/01/2027. A decisão temporariamente prevalece sobre a ausência de datas fixas e sobre a sequência operacional anterior. Manter B01–B50 e Mapa 106 como histórico e rastreabilidade, não cronograma paralelo. A planilha `Edital Verticalizado` continua única fonte de conclusão real. Fotografia 21/12: 80/182 confirmados, 102 pendentes, dos quais 18 itens-pai (alguns com conteúdo próprio) e 84 demais itens; cruzamento automatizado dos 102 pendentes com a programação abaixo, 102/102 uma única vez, nenhum omitido. Edital oficial consolidado até Edital 7, prova 17/01, P1=90, P2=90, P3=60 (duas questões de 20 linhas/15 pontos cada, peça até 50 linhas/30 pontos); P2+P3 são 150/240 pontos máximos. Fonte https://cdn.cebraspe.org.br/concursos/cd_26_analista/arquivos/560D92CE673D575FC9D1F95DF564F68524BC7CA9146A6E113C2F0C04313D67EB.pdf .
+
+**Carga de referência (não disponibilidade confirmada):** 10h líquidas/dia 21–26/12, conforme intenção de férias já declarada, e 2h em 27/12 e de 28/12 em diante, conforme retorno ao serviço. 8h30/dia para teoria dirigida/questões (inclui correção); 1h P3; 30min revisão ativa. 48h30 primeira passagem + 2h30 reserva 26/12 + 2h reserva/auditoria 27/12 = 53h de janela de cobertura (48h30 planejadas). O cronograma é intenso; não prometer domínio nem presumir horas efetivas. Se Natal/serviço reduzir carga, usar reserva, cortar aprofundamento e volume de questões, manter todos os temas; se insuficiente, apontar itens residuais e ajuste necessário, jamais assinalar cobertura falsa. 
+
+**Gate de avanço:** ensinar núcleo integral de cada item/subitem (regras, contrastes, exceções, fonte), testar com conjunto curto de questões oficiais prioritárias, corrigir erros imediatamente de modo objetivo e registrá-los; sem reteste obrigatório, sem exigir nota mínima para avançar, sem abrir ciclo de aprofundamento sobre matéria já ensinada. Lacuna real ainda não ensinada recebe complemento breve dentro do limite; se não couber, registrar explicitamente para reserva, sem checkbox. Partes já estudadas: diagnóstico e auditoria documental breve, sem refazer aulas; 3.4/4.2/4.4 ainda não concluídos formalmente. Seleção de oficiais por aderência/vigência, não cobrar conteúdo não ensinado; reservar excedentes para revisão. Tempo sugerido 6–10 itens C/E por bloco temático, adaptar ao volume e ao tempo, correção 15–20 min salvo erro factual essencial. Preferir leitura dirigida, comparação e recuperação ativa ao estudo exaustivo. Questões adicionais não podem estourar a carga do dia. Se uma matéria atingir o limite, avançar e registrar residual. P3 diariamente, somente repertório P2 já visto; não criar APKG novo sem solicitação.
+
+### 21–27/12 — primeira passagem e cobertura
+| Dia | Blocos com itens exatos da verticalização (P1 ADM, CONST, TI; P2 LING, ASR, PROC, CPOL) | Tempo dirigido | P3 (1h) |
+|---|---|---:|---|
+| 21/12 | ADM 3/3.4 e 4/4.2/4.4 (auditoria/finais 66–70), 5/5.1–5.2 poderes, 6/6.1–6.5 responsabilidade civil, 7 improbidade. PROC 1.4 indicações/pareceres/requerimentos/vetos, 1.5 iniciativa, 2 (auditar 2.1 já estudado). CPOL 5–6 sistemas eleitorais/partidos. | ADM 5h; PROC 2h; CPOL 1h30 | PROC, questão 20 linhas |
+| 22/12 | ADM 8/8.1–8.4 modelos de gestão/redes/coprodução/valor; 9/9.1–9.4 governança/Decreto 9.203; 10/10.1–10.7 licitações e contratos, ETP/TR/fiscalização. LING 5/5.1–5.3 enunciação/discurso/retórica parlamentar. | ADM 8–9 2h15; ADM 10 4h15; LING 2h | LING, questão 20 linhas |
+| 23/12 | CONST 2–6 fundamentos/direitos, organização/intervenção, administração/servidores/militares, Legislativo e parlamentares; 7/7.3–7.4 RICD arts.226–251 e 262–273. LING 6/6.1–6.2 gêneros/intertextualidade/retextualização; 7/7.1–7.3 variação, oralidade; 8 gramáticas. | CONST 2–6 3h30; RICD 2h; LING 3h | PROC (recorte P2), peça: estrutura/esboço |
+| 24/12 | LING 9 funções, 10 retórica/figuras, 11 comunicação oficial, 12 lógica, 13 LC 95/98. ASR 2.3–2.8 revisão/edição, formatação, normalização, CAT, controle/SLA, vocabulário/adaptação. CPOL 7 organização política brasileira. | LING 9–11 2h; 12–13 2h30; ASR 3h; CPOL 1h | LC95/Comunicação, questão 20 linhas |
+| 25/12 | ADM 11 LAI e 12 LGPD. ASR 3/3.1–3.4 IA parlamentar, busca, atas/resumos, modelos; 4/4.1–4.3 LGPD/autoral/segurança. TI 4/4.1–4.3 segurança/governança; 5/5.1–5.3 IA, prompts/aprendizado; 6 ética digital. Integrar LGPD/IA/segurança, sem presumir equivalência de escopos. | ADM 2h; ASR 3h30; TI 3h | ASR, questão 20 linhas |
+| 26/12 | TI 1 Office365, 7/7.1 dados, 8/8.1–8.4 gráficos/BI/storytelling. CPOL 8 política internacional e brasileira contemporânea, 9 Teoria do Estado/formação dos Estados, 10 formação Estado brasileiro, 11 história voto/partidos. | TI 3h; CPOL 3h; reserva 2h30 para resíduos prioritários | Peça P2 até 50 linhas (rascunho cronometrado) |
+| 27/12 | Reserva e auditoria de cobertura dos 182 itens: verificar todos planejados e pendentes reais, fechar somente comprovados; repor residual dentro da carga. Não iniciar revisão extensa. | 2h | Se houver sobra, P3 breve |
+
+### 28/12–16/01 — segunda passagem (2h/dia após férias, ajustar ao serviço)
+Dias normais: 75min revisão mista e questões/correção + 45min P3, exceto simulados e 16/01. 
+| Data | Revisão/objetiva | P3 |
+|---|---|---|
+| 28/12 | ADM 3.4, 4.1–4.4, decadência/decisão coordenada/forma, PAD | PROC 1.4–1.5 |
+| 29/12 | ADM 5–7 | LING 5–7 |
+| 30/12 | ADM 8–10 | ASR 2.3–2.8 |
+| 31/12 | ADM 11–12, TI 4–6 | ASR 3–4 |
+| 01/01 | CONST 2–6, RICD P1 (7.1–7.4) e RCCN P1 8.1–8.2 | PROC Regimentos P2 |
+| 02/01 | Simulado 1, 60 P1 (100min; 20min registro) | — |
+| 03/01 | Simulado 1, 30 P1 + 30 P2 (100min; 20min registro) | — |
+| 04/01 | Simulado 1, 60 P2 (100min; 20min registro) | — |
+| 05/01 | Correção mista do simulado e principais lacunas | LC95, questão 20 linhas |
+| 06/01 | Revisão breve dos erros P2 | Duas questões discursivas de até 20 linhas + correção |
+| 07/01 | — | Peça de até 50 linhas cronometrada + correção |
+| 08/01 | PORT, ING, TI 1/7/8 (erros específicos) | CPOL 5–11, questão 20 linhas |
+| 09/01 | Simulado 2, 60 P1 (100min; 20min registro) | — |
+| 10/01 | Simulado 2, 30 P1 + 30 P2 (100min; 20min registro) | — |
+| 11/01 | Simulado 2, 60 P2 (100min; 20min registro) | — |
+| 12/01 | Correção simulado 2 (prioridade por pontos líquidos) | Questão P2 de maior lacuna |
+| 13/01 | — | Peça técnica P2 cronometrada + correção |
+| 14/01 | PROC RICD P2 arts.25–64/95–200, RCCN 1–71; LING 13 | Questão 20 linhas |
+| 15/01 | Erros recorrentes P1/P2, ASR/CPOL se lacunas, prazos/quóruns | Esboços curtos de dois temas P2 |
+| 16/01 | Revisão leve (até 1h), conferência local/documentos/logística/descanso | — |
+| 17/01 | Prova oficial | Prova oficial |
+
+Simulados fracionados totalizam 180 itens (90 P1 e 90 P2) cada; medir desempenho por prova, sem chamar de simulado integral contínuo. Se surgir dia livre de 5h, realizar as objetivas em bloco único, e P3 de 3h em sessão disponível (idealmente no mesmo dia se 8h disponíveis), sem impor disponibilidade não confirmada. Correções nos limites; revisão nos 20 dias prioriza itens de menor nota e alto valor, ajustes dentro do próprio cronograma, não retorno à primeira passagem. Reservar questões não usadas para esses simulados. Nenhuma incidência por disciplina presumida.
+
 ## Verificação de fontes do Gran — 09/11/2026 (não altera a ordem)
 
 Pasta do usuário: https://drive.google.com/drive/folders/1S17zTVmHZFMi58isIV4gOB_tQ8vSr7Cd . Conferidas **15 disciplinas/seções principais** e amostras do conteúdo das subpastas. Há degravações textuais reais (por exemplo RICD e Linguística) e também PDFs só de slides (por exemplo os sete materiais identificados em ASR T01). Portanto **não tratar todos os PDFs como degravação nem declarar cobertura só por título**; ler a fonte quando fizer o planejamento do bloco e verificar a norma vigente. O que não estiver em degravação pode exigir slide + vídeo ou ensino complementar. O usuário relata ter concluído as aulas do Gran de redação discursiva; isto NÃO comprova treino de P3 escrito nem cobre automaticamente item objetivo. Revisões Anki relatadas sem quantidade; não marcar D+1/D+7/D+21 sem evidência específica.
