@@ -1,6 +1,6 @@
 # PLANO MESTRE OPERACIONAL — GRAN + EDITAL — CARGO 11
 
-**Checkpoint 21/12/2026:** ADM4.4 e 5/5.1/5.2 primeira passagem relatada; lacunas de OCFS/delegação, disciplinar e revisão hierárquica ficam para revisão, sem reteste bloqueante. Próximo ADM6, depois 7 e demais blocos de 21/12; manter auditoria residual de 3.4/4.2 na reserva. Link do plano registrado na aba Materiais linha20. Controle canônico de conclusão na verticalização, sem antecipar revisão. Chat: item oficial integral ou link caderno/página/item, sem paráfrases.
+**Checkpoint 21/12/2026:** ADM4.4, 5/5.1/5.2 e 6/6.1–6.5 primeira passagem relatada. Q110/112 STM: distinguir ação direta contra Estado e regresso, solidariedade e subsidiariedade; recuperação na revisão, sem reteste bloqueante. ADM7 em andamento, não concluído. Depois, cumprir PROC/CPOL/P3 de 21/12, manter reserva 26–27 e auditoria residual 3.4/4.2. Link do plano na aba Materiais linha20. Chat: item oficial integral quando permitido ou link caderno/página/item, sem paráfrases.
 
 **Criado:** 02/11/2026. **Fonte de verdade da ORDEM de estudos**, consultada antes de responder «o que devo estudar?». **Não é tarefa do candidato ler este documento.** Revisar e atualizar aqui no GitHub sempre que o candidato relatar conclusão/estudo parcial, o edital for retificado ou a grade Gran mudar. O controle de conclusão por item permanece EXCLUSIVAMENTE em `Edital Verticalizado` na planilha canônica.
 
