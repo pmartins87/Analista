@@ -1,6 +1,6 @@
 # PLANO MESTRE OPERACIONAL — GRAN + EDITAL — CARGO 11
 
-**Checkpoint 21/12/2026:** ADM4.4, 5/5.1/5.2 e 6/6.1–6.5 primeira passagem relatada. Q110/112 STM: distinguir ação direta contra Estado e regresso, solidariedade e subsidiariedade; recuperação na revisão, sem reteste bloqueante. ADM7 em andamento, não concluído. Depois, cumprir PROC/CPOL/P3 de 21/12, manter reserva 26–27 e auditoria residual 3.4/4.2. Link do plano na aba Materiais linha20. Chat: item oficial integral quando permitido ou link caderno/página/item, sem paráfrases.
+**Checkpoint 21/12/2026:** ADM4.4, 5/5.1/5.2, 6/6.1–6.5 e 7 primeira passagem relatada; corrigidos erros e dúvidas de responsabilidade civil e LIA (sucessão, solidariedade patrimonial, ANPC, ação repressiva). Sem reteste imediato. Próximo PROC 1.4/1.5/2, CPOL 5–6 e P3 de 21/12; manter reserva 26–27 e auditoria residual 3.4/4.2. Painéis integrais quando permitido; trocar se inviável; links fora; correção local comentada por item. Link do plano na aba Materiais linha20.
 
 **Criado:** 02/11/2026. **Fonte de verdade da ORDEM de estudos**, consultada antes de responder «o que devo estudar?». **Não é tarefa do candidato ler este documento.** Revisar e atualizar aqui no GitHub sempre que o candidato relatar conclusão/estudo parcial, o edital for retificado ou a grade Gran mudar. O controle de conclusão por item permanece EXCLUSIVAMENTE em `Edital Verticalizado` na planilha canônica.
 
