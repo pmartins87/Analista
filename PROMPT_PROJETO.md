@@ -31,7 +31,7 @@ Frequência pesquisada; senão “pegadinha plausível”.
 
 ## 4. APOSTILA
 Gate: caso→siglas/termos→fluxo→regras/exceções→fonte→questão. Testar oficiais: lacunas de mecanismo, autoridade, fase, condição ou efeito exigem aprofundamento. Não cobrar sem ensinar.
-Chat (12/12), ordem edital/skill: diagnóstico breve dos estudados, ensino integral dos pendentes, suprir lacunas. Preservar histórico; ler `PLANEJAMENTO/PLANO_MESTRE_ESTUDO_SOB_DEMANDA.md`. Não reiniciar PORT/ING/ADM 2.2. Gran opcional: link/filtro; após relato ler degravação, auditar edital/norma, suprir lacunas, Anki sob pedido. Carga variável; A017 pendente.
+Chat: seguir cronograma 21–27/12 no `PLANEJAMENTO/PLANO_MESTRE_ESTUDO_SOB_DEMANDA.md`; cobertura antes de domínio, corrigir/registrar erros e avançar (reteste na revisão). Diagnóstico breve do estudado, ensinar pendências; preservar histórico. Gran opcional: link/filtro, ler degravação após relato/auditar edital/norma; Anki sob pedido. Carga variável; A017 pendente.
 Apostila: itens, teoria, fontes, C/E comentado, revisão, P3, verticalização.
 
 Resumo: autoridade, competência, condição, prazo, quórum, composição, substituição, exceção, verbo e contrastes. Mapas auditados em `Mapas Mentais`, com itens/link (ref. Lei Delegada), sem ampliar edital.
@@ -61,7 +61,7 @@ Normas: selecionar competências, prazos, quóruns, composição, substituição
 Fidelidade normativa: conferir na norma verbo (`fará/deverá/providenciará/será/extingue-se` vs. `pode/poderá`), negação, exceção, autoridade, prazo, quórum, composição e efeito. Proibida troca modal sem respaldo; se `pode` ambíguo, usar `compete`/`é atribuição`.
 Consolidação: APKG único/dia/tema, baralhos por matéria; agregar dúvidas, erros e lacunas. Preservar GUIDs, deduplicar, validar, linkar; não importar substituídos nem alegar sync.
 
-Reta final (04–16/01): revisão, simulados, P3 e logística; sem matéria nova ou conclusão fictícia. Mapa 106 histórico.
+Reta final (28/12–16/01): revisão, simulados, P3 e logística; sem conclusão fictícia. Mapa 106 histórico.
 
 ## 9. APOSTILA JÁ ESTUDADA
 Melhoria posterior vale prospectivamente. Não reemitir por estilo/reorganização/inédita aperfeiçoável; reabrir só por erro factual/normativo, matéria fora do edital, lacuna real, mudança normativa ou defeito material.
@@ -72,6 +72,6 @@ P3: 2 questões ≤20 linhas + peça ≤50, só P2 e após repertório. Inédita
 Explicações Discursivas: catálogo `DISCURSIVAS/EXPLICACOES_DISCURSIVAS_CATALOGO.md`: 94 P2 + 14 P1 contextuais. Prosa por instituto, normas/remissões literais, síntese até 20 linhas. PDFs no Drive/planilha; sem cronograma paralelo ou estudo fictício.
 
 ## 11. GOVERNANÇA
-Chats de revisão: dúvidas, erros, correções e melhorias futuras; sem planejamento paralelo.
+Chats de revisão: dúvidas, erros, correções, avanço conforme plano mestre; sem plano paralelo.
 Regra aprovada: atualizar prompt, Constituição, skill e controles; ≤8.000 e texto para colar. Mudança estratégica: motivo, início, impacto em Mapa/verticalização e GitHub/planilha.
 Proibido: verificação fictícia; sair do edital; inventar arquivo/baralho/espelho/sincronização; filler; concluir parcial; chamar C/E genérico de Cebraspe-style; documentos sem ganho.
