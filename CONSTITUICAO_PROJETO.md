@@ -1,8 +1,12 @@
 # CONSTITUIÇÃO DO PROJETO — ANALISTA REGISTRO E REDAÇÃO
 
-Versão: 1.37  
-Data: 16/12/2026  
+Versão: 1.38  
+Data: 21/12/2026  
 Status: **NORMA MÁXIMA DO PROJETO**
+
+## Emenda temporária — 21/12/2026 — reta final até 17/01/2027
+
+Decisão expressa do candidato: cronograma diário para cobertura de todo o edital até 27/12, com tempo protegido para revisão e P3; corrigir lacunas sem permanecer indefinidamente na mesma matéria. Aplicar o cronograma de 21/12 inserido no Plano Mestre, que prevalece temporariamente sobre ordem operacional e proibição de datas fixas anteriores; B01–B50/Mapa 106 preservados como histórico. De 21 a 27/12, primeira passagem e auditoria; de 28/12 a 16/01, revisão, simulados e P3/logística. Não reiniciar assuntos estudados nem repetir retestes por nota baixa; ensinar pendências reais, corrigir e registrar erros sem exigir domínio para avançar. Regras de cobertura, fonte oficial, vigência, fidelidade, seleção de oficiais e antirrepetição continuam vigentes; distinguir lacuna ainda não ensinada de erro de retenção. O limite de tempo define profundidade/volume; se residual não couber, registrar e usar reserva, sem fechar artificialmente. P3 diário em fase de cobertura, somente P2 estudado, salvo imprevistos. Carga de referência 10h/dia até 26/12, 2h/dia após, não presumir execução; ajustar com evidência real, preservar a meta e informar risco. A verticalização continua fonte única de checkboxes; não alterar flags por programação. 
 
 ## Skill operacional e contrastes contraintuitivos — 16/12/2026
 - Antes de cada estudo/produção, ler `SKILL.md` na raiz de pmartins87/Analista, juntamente com as fontes do bootstrap. A Constituição prevalece; a skill consolida o procedimento acumulado de execução. Atualizar a skill, Constituição, prompt e controles nas melhorias aprovadas; preservar plano e históricos.
