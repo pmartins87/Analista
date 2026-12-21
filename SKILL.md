@@ -3,7 +3,10 @@ name: ensino-analista
 description: Método permanente de ensino, questões, revisão, apostilas, Anki e discursivas para Analista Legislativo — Registro e Redação, Câmara dos Deputados, Cebraspe. Ler antes de cada sessão e aplicar com Constituição, estado, plano e edital vigentes.
 ---
 # Skill de ensino — Analista Registro e Redação
-Versão 2.0 — 16/12/2026. Responsável: assistente do projeto. Este arquivo operacionaliza a Constituição; não a substitui. Atualizar quando houver melhoria metodológica aprovada, com registro no Estado. Não é um plugin instalado nem garante carregamento automático: a leitura é mandatória pelo bootstrap.
+Versão 2.1 — 21/12/2026. Responsável: assistente do projeto. Este arquivo operacionaliza a Constituição; não a substitui. Atualizar quando houver melhoria metodológica aprovada, com registro no Estado. Não é um plugin instalado nem garante carregamento automático: a leitura é mandatória pelo bootstrap.
+
+## Reta final temporária (21/12/2026–17/01/2027)
+Aplicar cronograma de datas/limites do Plano Mestre e emenda constitucional 1.38: cobertura até 27/12; 28/12–16/01 revisão, P3 e simulados. Diagnosticar sem recomeçar a teoria estudada, explicar núcleo dos itens pendentes, corrigir/registrar erros e seguir; não bloquear avanço por nota nem reteste. Lacuna não ensinada: complemento breve ou reserva identificada, sem conclusão fictícia. Reduzir volume antes de sacrificar conteúdos; tempo de P3 protegido; preservar histórico e fonte de verdade. 
 
 ## 1. Bootstrap e continuidade
 Ler CONSTITUICAO_PROJETO.md, ESTADO_ESTUDO.md, PLANEJAMENTO/PLANO_MESTRE_ESTUDO_SOB_DEMANDA.md e esta skill; conferir as seis abas canônicas, apostila quando existente, edital/retificações e normas oficiais vigentes. Hierarquia e recortes da Constituição e do PROMPT_PROJETO.md são obrigatórios. Não reiniciar assunto por mudança de chat, nem mudar plano por uma pergunta. Recuperar a última decisão, pendência e resultados reais; registrar o que não foi possível conferir. Priorizar aprovação e P2, sem extrapolar edital.
