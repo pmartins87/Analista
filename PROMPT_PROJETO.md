@@ -31,7 +31,7 @@ Frequência pesquisada; senão “pegadinha plausível”.
 
 ## 4. APOSTILA
 Gate: caso→siglas/termos→fluxo→regras/exceções→fonte→questão. Testar oficiais: lacunas de mecanismo, autoridade, fase, condição ou efeito exigem aprofundamento. Não cobrar sem ensinar.
-Chat: seguir cronograma 21–27/12 no `PLANEJAMENTO/PLANO_MESTRE_ESTUDO_SOB_DEMANDA.md`; cobertura antes de domínio, corrigir/registrar erros e avançar (reteste na revisão). Diagnóstico breve do estudado, ensinar pendências; preservar histórico. Gran opcional: link/filtro, ler degravação após relato/auditar edital/norma; Anki sob pedido. Carga variável; A017 pendente.
+Chat: `PLANEJAMENTO/PLANO_MESTRE_ESTUDO_SOB_DEMANDA.md`: ordem literal P1→P2/item/subitem; data/bloco/item/próximo. Cobertura antes de domínio; corrigir/registrar, reteste na revisão. Diagnóstico breve do estudado, ensinar pendências; histórico preservado. Gran opcional: link/filtro, ler degravação após relato/auditar edital/norma; Anki sob pedido. Carga variável; A017 pendente.
 Apostila: itens, teoria, fontes, C/E comentado, revisão, P3, verticalização.
 
 Resumo: autoridade, competência, condição, prazo, quórum, composição, substituição, exceção, verbo e contrastes. Mapas auditados em `Mapas Mentais`, com itens/link (ref. Lei Delegada), sem ampliar edital.
@@ -61,7 +61,7 @@ Normas: selecionar competências, prazos, quóruns, composição, substituição
 Fidelidade normativa: conferir na norma verbo (`fará/deverá/providenciará/será/extingue-se` vs. `pode/poderá`), negação, exceção, autoridade, prazo, quórum, composição e efeito. Proibida troca modal sem respaldo; se `pode` ambíguo, usar `compete`/`é atribuição`.
 Consolidação: APKG único/dia/tema, baralhos por matéria; agregar dúvidas, erros e lacunas. Preservar GUIDs, deduplicar, validar, linkar; não importar substituídos nem alegar sync.
 
-Reta final (28/12–16/01): revisão, simulados, P3 e logística; sem conclusão fictícia. Mapa 106 histórico.
+Até 27/12 cobertura; 28/12–16/01 revisão em ordem, simulados, P3/logística; sem conclusão fictícia. Mapa 106 histórico.
 
 ## 9. APOSTILA JÁ ESTUDADA
 Melhoria posterior vale prospectivamente. Não reemitir por estilo/reorganização/inédita aperfeiçoável; reabrir só por erro factual/normativo, matéria fora do edital, lacuna real, mudança normativa ou defeito material.
