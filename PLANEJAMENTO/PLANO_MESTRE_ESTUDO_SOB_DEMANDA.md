@@ -1,6 +1,6 @@
 # PLANO MESTRE OPERACIONAL — GRAN + EDITAL — CARGO 11
 
-**Checkpoint 23/12/2026:** 98/182 marcados, 84 pendentes; ADM4/4.2 auditados e ADM8–8.4 concluídos por relato de 8/8 sem dúvida. ADM3/3.4 resíduos preservados. ADM9–9.4 apresentado; bateria pendente de confirmação, depois ADM10–12, CONST e TI em ordem literal. Bloco de 22/12 segue em andamento no início de 23/12; sem alterar calendário ou presumir execução. PROC1.4/1.5 apresentados, bateria pendente, retomar na vez correta. Revisão e P3 protegidos.
+**Checkpoint 23/12/2026:** 103/182 marcados, 79 pendentes; ADM4/4.2 auditados, ADM8–8.4 concluídos (8/8 sem dúvida), ADM9–9.4 concluídos e corrigidos por relato do candidato (3 erros e 1 branco; demais respostas não discriminadas). ADM3/3.4 resíduos preservados. Próximo ADM10.1, depois ADM10.2–10.7, ADM11–12, CONST e TI em ordem literal. Bloco de 22/12 segue em andamento em 23/12; sem alterar calendário ou presumir execução. PROC1.4/1.5 apresentados, bateria pendente, retomar na vez correta. Revisão e P3 protegidos.
 
 **Criado:** 02/11/2026. **Fonte de verdade da ORDEM de estudos**, consultada antes de responder «o que devo estudar?». **Não é tarefa do candidato ler este documento.** Revisar e atualizar aqui no GitHub sempre que o candidato relatar conclusão/estudo parcial, o edital for retificado ou a grade Gran mudar. O controle de conclusão por item permanece EXCLUSIVAMENTE em `Edital Verticalizado` na planilha canônica.
 
@@ -343,7 +343,7 @@ Certificar todos os subitens com leitura, correção e questões; aplicar simula
 **Controle didático:** parental 5 no fechamento. **Prática:** questões C/E no filtro do Gran e correção comentada.
 
 ### B41 · Administração Pública — governança, liderança, estratégia e decreto 9.203
-**Status:** EM CURSO (aula e bateria propostas em 23/12, resolução não confirmada) · **Itens:** ADM 9.1, 9.2, 9.3, 9.4, 9.
+**Status:** CONCLUÍDO (primeira passagem e bateria corrigida em 23/12; lacunas registradas para revisão, sem domínio presumido) · **Itens:** ADM 9.1, 9.2, 9.3, 9.4, 9.
 **Conteúdo literal e referência à verticalização:** 9.1: Governança pública: conceito, distinção entre governança e governabilidade e alinhamento estratégico. [linha 57] · 9.2: Mecanismos de governança: liderança, estratégia e controle. [linha 58] · 9.3: Conceito de valor público: geração de valor para a sociedade, entrega de resultados, sustentabilidade e avaliação de impactos [linha 59] · 9.4: Decreto Federal nº 9.203/2017 e suas alterações (política de governança da administração pública federal direta, autárquica e [linha 60] · 9: Governança na Administração Pública. [linha 56].
 **Fonte de ensino:** Gran Governança; Decreto 9.203/2017 oficial e atualizações.
 **Controle didático:** parental 9 no fechamento. **Prática:** questões C/E no filtro do Gran e correção comentada.
