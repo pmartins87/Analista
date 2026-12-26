@@ -1,6 +1,6 @@
 # PLANO MESTRE OPERACIONAL — GRAN + EDITAL — CARGO 11
 
-**Checkpoint 23/12/2026:** 103/182 marcados, 79 pendentes; ADM4/4.2 auditados, ADM8–8.4 concluídos (8/8 sem dúvida), ADM9–9.4 concluídos e corrigidos por relato do candidato (3 erros e 1 branco; demais respostas não discriminadas). ADM3/3.4 resíduos preservados. Próximo ADM10.1, depois ADM10.2–10.7, ADM11–12, CONST e TI em ordem literal. Bloco de 22/12 segue em andamento em 23/12; sem alterar calendário ou presumir execução. PROC1.4/1.5 apresentados, bateria pendente, retomar na vez correta. Revisão e P3 protegidos.
+**Checkpoint 26/12/2026:** 103/182 marcados, 79 pendentes. ADM9 concluído/corrigido em 23/12; ADM10.1 apresentado em 26/12 com questões pendentes. Próximos 10.2–10.7, 11,12; na sequência CONST/TI e P2. ADM3/3.4 resíduos preservados. PROC1.4/1.5 apresentados, bateria pendente. Meta até 27/12 em risco real, preservar reserva, P3, ordem literal; não inferir execução ou alterar calendário sem decisão informada.
 
 **Criado:** 02/11/2026. **Fonte de verdade da ORDEM de estudos**, consultada antes de responder «o que devo estudar?». **Não é tarefa do candidato ler este documento.** Revisar e atualizar aqui no GitHub sempre que o candidato relatar conclusão/estudo parcial, o edital for retificado ou a grade Gran mudar. O controle de conclusão por item permanece EXCLUSIVAMENTE em `Edital Verticalizado` na planilha canônica.
 
@@ -355,7 +355,7 @@ Certificar todos os subitens com leitura, correção e questões; aplicar simula
 **Controle didático:** evitar vídeos repetitivos se questões dominadas. **Prática:** questões C/E no filtro do Gran e correção comentada.
 
 ### B43 · Administrativo — licitações e procedimentos da Lei 14.133
-**Status:** PENDENTE · **Itens:** ADM 10.1.
+**Status:** EM CURSO (aula e bateria propostas em 26/12; resolução pendente) · **Itens:** ADM 10.1.
 **Conteúdo literal e referência à verticalização:** 10.1: Licitação Pública: conceito, princípios, finalidade do procedimento licitatório, modalidades, dispensa e inexigibilidade de l [linha 62].
 **Fonte de ensino:** Lei 14.133, modalidades, dispensa/inexigibilidade + Gran.
 **Controle didático:** parental 10 só no fechamento contratual. **Prática:** questões C/E no filtro do Gran e correção comentada.
